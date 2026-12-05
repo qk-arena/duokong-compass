@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-05 07:32 UTC",
- "generated_at_bj": "2026-12-05 15:32",
+ "generated_at_utc": "2026-12-05 17:06 UTC",
+ "generated_at_bj": "2026-12-06 01:06",
  "source_primary": "Gate.io 现货公开接口",
  "source_fallback": "Binance Vision",
  "note": "正式信号只用已收盘 K 线；动量与趋势分开；无合成概率；美股为币安币股行情（跟踪股价可能有小幅偏离），历史短，只开 4h/日线",
@@ -10,12 +10,12 @@
    "timeframes": {
     "4h": {
      "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -2075.54，无连续收敛/放大",
+     "momentum_basis": "MACD 柱 -1954.22，无连续收敛/放大",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
-      "pos": 4,
-      "neg": 16,
+      "pos": 3,
+      "neg": 17,
       "valid": 21
      },
      "trend_votes": {
@@ -24,30 +24,30 @@
       "valid": 18
      },
      "macd": {
-      "dif": -3375.73,
-      "dea": -2337.96,
-      "hist": -2075.54,
+      "dif": -4055.62,
+      "dea": -3078.51,
+      "hist": -1954.22,
       "hist5": [
-       -1594.58,
-       -1389.01,
-       -1458.28,
        -1813.03,
-       -2075.54
+       -2075.54,
+       -1997.51,
+       -1972.66,
+       -1954.22
       ],
-      "cross_bars_ago": 15,
+      "cross_bars_ago": 18,
       "cross_kind": "死叉"
      },
-     "sma50": 57791.89,
-     "sma200": 65918.1,
-     "atr_pct": 5.38,
-     "vol20_pct": 3.0,
-     "maxdd120_pct": -32.47,
+     "sma50": 56730.33,
+     "sma200": 65395.65,
+     "atr_pct": 5.75,
+     "vol20_pct": 3.04,
+     "maxdd120_pct": -35.31,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -3375.73 / DEA -2337.96 / 柱 -2075.54"
+       "detail": "MACD DIF -4055.62 / DEA -3078.51 / 柱 -1954.22"
       },
       {
        "name": "RSI",
@@ -59,37 +59,37 @@
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -15.97%"
+       "detail": "ROC10 -20.01%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -25.73%"
+       "detail": "ROC60 -27.54%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 13 / %D 11"
+       "vote": -1,
+       "detail": "随机 %K 9 / %D 12"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -159"
+       "detail": "CCI20 -143"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 12 / 下 96"
+       "detail": "Aroon 上 4 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 61 / +DI 5 / -DI 43"
+       "detail": "ADX 72 / +DI 4 / -DI 43"
       },
       {
        "name": "OBV量能",
@@ -101,103 +101,103 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 54424.60 / SMA50 57791.89"
+       "detail": "SMA20 51966.19 / SMA50 56730.33"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 57791.89 / SMA200 65918.10"
+       "detail": "SMA50 56730.33 / SMA200 65395.65"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 50619.35 / EMA26 53995.07"
+       "detail": "EMA12 47767.74 / EMA26 51823.36"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -4.52"
+       "detail": "EWMAC16/64 标准化 -5.92"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 51500.75"
+       "detail": "唐奇安20 中轨 51299.90"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
        "vote": -1,
-       "detail": "Supertrend ATR带 36438.79~52540.41"
+       "detail": "Supertrend ATR带 34339.59~50413.81"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 52518.85"
+       "detail": "PSAR 空头侧 48177.54"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 52042.95 / 云底 50067.73"
+       "detail": "一目 云顶 51534.00 / 云底 48980.88"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -8.23"
+       "detail": "线性回归50 标准化斜率 -11.21"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 57791.89"
+       "detail": "价 / SMA50 56730.33"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 65918.10"
+       "detail": "价 / SMA200 65395.65"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -31.9%"
+       "detail": "TSMOM120 -34.7%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 54424.60"
+       "detail": "布林中轨 51966.19"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -144.29 / 信号 -88.23"
+       "detail": "KST -189.87 / 信号 -129.80"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 46.2%"
+       "detail": "距 250 根新高回撤 48.4%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.01（反向）"
+       "detail": "%B 0.07（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
-       "vote": 1,
-       "detail": "Z -2.06（反向）"
+       "vote": 0,
+       "detail": "Z -1.70（反向）"
       },
       {
        "name": "RSI反转",
@@ -209,19 +209,19 @@
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "60根收益偏度 -1.32（反向）"
+       "detail": "60根收益偏度 -1.19（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 84%"
+       "detail": "下行波动占比 85%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.31"
+       "detail": "价量相关 -0.32"
       },
       {
        "name": "VWAP位置20",
@@ -233,37 +233,37 @@
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.297"
+       "detail": "CMF -0.260"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 14"
+       "detail": "MFI 17"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.30"
+       "detail": "A/D 20根归一斜率 -0.26"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -1.09 ATR"
+       "detail": "HMA55 3根斜率 -1.36 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -2.75 ATR"
+       "detail": "收盘距 KAMA30 -1.76 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.61 / VI- 1.34"
+       "detail": "VI+ 0.66 / VI- 1.35"
       },
       {
        "name": "Keltner位置",
@@ -275,11 +275,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 1.39"
+       "detail": "未突破，量比 1.29"
       }
      ],
-     "last_close": 44129.8,
-     "last_candle_t": 1796428800,
+     "last_close": 42272.6,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Gate.io"
     },
@@ -1061,7 +1061,7 @@
      "source": "Gate.io 日线重采样（自然月）"
     }
    },
-   "snapshot_price": 45293.1,
+   "snapshot_price": 43230.5,
    "snapshot_price_source": "Gate.io ticker（生成时刻现价）",
    "price_source": "Gate.io",
    "spark_1d": [
@@ -1133,8 +1133,8 @@
    "symbol": "ETH",
    "timeframes": {
     "4h": {
-     "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -40.63，无连续收敛/放大",
+     "momentum_dir": "偏空",
+     "momentum_basis": "MACD 死叉且柱连续放大向下，柱 -53.93",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
@@ -1144,76 +1144,76 @@
      },
      "trend_votes": {
       "pos": 0,
-      "neg": 17,
+      "neg": 18,
       "valid": 18
      },
      "macd": {
-      "dif": -52.13,
-      "dea": -31.81,
-      "hist": -40.63,
+      "dif": -76.31,
+      "dea": -49.34,
+      "hist": -53.93,
       "hist5": [
-       -16.42,
-       -15.27,
-       -14.48,
        -29.85,
-       -40.63
+       -40.63,
+       -42.15,
+       -44.16,
+       -53.93
       ],
-      "cross_bars_ago": 13,
+      "cross_bars_ago": 16,
       "cross_kind": "死叉"
      },
-     "sma50": 1639.96,
-     "sma200": 1879.25,
-     "atr_pct": 4.54,
-     "vol20_pct": 2.9,
-     "maxdd120_pct": -24.27,
+     "sma50": 1618.42,
+     "sma200": 1865.28,
+     "atr_pct": 5.15,
+     "vol20_pct": 3.18,
+     "maxdd120_pct": -29.83,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -52.13 / DEA -31.81 / 柱 -40.63"
+       "detail": "MACD DIF -76.31 / DEA -49.34 / 柱 -53.93"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 27.1"
+       "detail": "RSI14 23.2"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -8.65%"
+       "detail": "ROC10 -20.22%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -16.50%"
+       "detail": "ROC60 -21.87%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
        "vote": -1,
-       "detail": "随机 %K 18 / %D 25"
+       "detail": "随机 %K 11 / %D 17"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -223"
+       "detail": "CCI20 -194"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 16 / 下 96"
+       "detail": "Aroon 上 4 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 36 / +DI 9 / -DI 39"
+       "detail": "ADX 44 / +DI 7 / -DI 45"
       },
       {
        "name": "OBV量能",
@@ -1225,169 +1225,169 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 1592.67 / SMA50 1639.96"
+       "detail": "SMA20 1546.22 / SMA50 1618.42"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 1639.96 / SMA200 1879.25"
+       "detail": "SMA50 1618.42 / SMA200 1865.28"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 1533.78 / EMA26 1585.91"
+       "detail": "EMA12 1462.15 / EMA26 1538.46"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -2.45"
+       "detail": "EWMAC16/64 标准化 -3.46"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 1514.63"
+       "detail": "唐奇安20 中轨 1511.91"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
        "vote": -1,
-       "detail": "Supertrend ATR带 1182.41~1604.46"
+       "detail": "Supertrend ATR带 1091.57~1530.31"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 1583.84"
+       "detail": "PSAR 空头侧 1513.81"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 1540.15 / 云底 1510.43"
+       "detail": "一目 云顶 1498.86 / 云底 1452.26"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -3.87"
+       "detail": "线性回归50 标准化斜率 -5.44"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 1639.96"
+       "detail": "价 / SMA50 1618.42"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 1879.25"
+       "detail": "价 / SMA200 1865.28"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -23.6%"
+       "detail": "TSMOM120 -28.9%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 1592.67"
+       "detail": "布林中轨 1546.22"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -69.02 / 信号 -41.32"
+       "detail": "KST -107.23 / 信号 -64.09"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 43.3%"
+       "detail": "距 250 根新高回撤 47.4%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.13（反向）"
+       "detail": "%B -0.09（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "Z -2.50（反向）"
+       "detail": "Z -2.34（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 1,
-       "detail": "RSI 27 极端反转读法"
+       "detail": "RSI 23 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "60根收益偏度 -1.17（反向）"
+       "detail": "60根收益偏度 -1.20（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 72%"
+       "detail": "下行波动占比 77%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.51"
+       "detail": "价量相关 -0.52"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -2.52 ATR"
+       "detail": "收盘距 VWAP20 -3.23 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.185"
+       "detail": "CMF -0.204"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 38"
+       "detail": "MFI 37"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.18"
+       "detail": "A/D 20根归一斜率 -0.20"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.57 ATR"
+       "detail": "HMA55 3根斜率 -0.92 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -3.03 ATR"
+       "detail": "收盘距 KAMA30 -2.54 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.72 / VI- 1.24"
+       "detail": "VI+ 0.72 / VI- 1.25"
       },
       {
        "name": "Keltner位置",
@@ -1398,12 +1398,12 @@
       {
        "name": "放量突破",
        "cat": "trend",
-       "vote": 0,
-       "detail": "未突破，量比 1.89"
+       "vote": -1,
+       "detail": "创20根新低，量比 2.08"
       }
      ],
-     "last_close": 1389.99,
-     "last_candle_t": 1796428800,
+     "last_close": 1287.99,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Gate.io"
     },
@@ -2185,7 +2185,7 @@
      "source": "Gate.io 日线重采样（自然月）"
     }
    },
-   "snapshot_price": 1417.08,
+   "snapshot_price": 1314.78,
    "snapshot_price_source": "Gate.io ticker（生成时刻现价）",
    "price_source": "Gate.io",
    "spark_1d": [
@@ -2257,13 +2257,13 @@
    "symbol": "SOL",
    "timeframes": {
     "4h": {
-     "momentum_dir": "偏空",
-     "momentum_basis": "MACD 死叉且柱连续放大向下，柱 -2.54",
+     "momentum_dir": "中性",
+     "momentum_basis": "MACD 柱 -2.54，无连续收敛/放大",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
-      "pos": 3,
-      "neg": 16,
+      "pos": 2,
+      "neg": 17,
       "valid": 21
      },
      "trend_votes": {
@@ -2272,72 +2272,72 @@
       "valid": 18
      },
      "macd": {
-      "dif": -3.04,
-      "dea": -1.77,
+      "dif": -3.97,
+      "dea": -2.7,
       "hist": -2.54,
       "hist5": [
-       -0.84,
-       -1.05,
-       -1.38,
        -2.08,
+       -2.54,
+       -2.47,
+       -2.44,
        -2.54
       ],
-      "cross_bars_ago": 15,
+      "cross_bars_ago": 18,
       "cross_kind": "死叉"
      },
-     "sma50": 70.19,
-     "sma200": 77.37,
-     "atr_pct": 5.26,
-     "vol20_pct": 2.98,
-     "maxdd120_pct": -25.61,
+     "sma50": 69.22,
+     "sma200": 76.79,
+     "atr_pct": 5.44,
+     "vol20_pct": 3.14,
+     "maxdd120_pct": -28.41,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -3.04 / DEA -1.77 / 柱 -2.54"
+       "detail": "MACD DIF -3.97 / DEA -2.70 / 柱 -2.54"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 23.4"
+       "detail": "RSI14 24.2"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -12.31%"
+       "detail": "ROC10 -21.24%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -18.81%"
+       "detail": "ROC60 -20.01%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 21 / %D 16"
+       "vote": -1,
+       "detail": "随机 %K 11 / %D 21"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -214"
+       "detail": "CCI20 -150"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 16 / 下 96"
+       "detail": "Aroon 上 4 / 下 84"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 49 / +DI 6 / -DI 47"
+       "detail": "ADX 59 / +DI 6 / -DI 45"
       },
       {
        "name": "OBV量能",
@@ -2349,169 +2349,169 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 67.70 / SMA50 70.19"
+       "detail": "SMA20 65.23 / SMA50 69.22"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 70.19 / SMA200 77.37"
+       "detail": "SMA50 69.22 / SMA200 76.79"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 64.09 / EMA26 67.13"
+       "detail": "EMA12 60.88 / EMA26 64.84"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -2.83"
+       "detail": "EWMAC16/64 标准化 -3.94"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 62.99"
+       "detail": "唐奇安20 中轨 62.88"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
        "vote": -1,
-       "detail": "Supertrend ATR带 46.31~66.29"
+       "detail": "Supertrend ATR带 45.24~64.54"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 66.35"
+       "detail": "PSAR 空头侧 61.78"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 63.12 / 云底 62.29"
+       "detail": "一目 云顶 63.12 / 云底 61.69"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -4.74"
+       "detail": "线性回归50 标准化斜率 -7.01"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 70.19"
+       "detail": "价 / SMA50 69.22"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 77.37"
+       "detail": "价 / SMA200 76.79"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -21.1%"
+       "detail": "TSMOM120 -24.0%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 67.70"
+       "detail": "布林中轨 65.23"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -93.55 / 信号 -51.69"
+       "detail": "KST -137.64 / 信号 -83.62"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 45.8%"
+       "detail": "距 250 根新高回撤 47.8%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.10（反向）"
+       "detail": "%B 0.02（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
-       "vote": 1,
-       "detail": "Z -2.39（反向）"
+       "vote": 0,
+       "detail": "Z -1.91（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 1,
-       "detail": "RSI 23 极端反转读法"
+       "detail": "RSI 24 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "60根收益偏度 -0.48（反向）"
+       "detail": "60根收益偏度 -0.43（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 71%"
+       "detail": "下行波动占比 72%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.40"
+       "detail": "价量相关 -0.44"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -2.90 ATR"
+       "detail": "收盘距 VWAP20 -2.98 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.272"
+       "detail": "CMF -0.239"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 24"
+       "detail": "MFI 27"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.27"
+       "detail": "A/D 20根归一斜率 -0.24"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.79 ATR"
+       "detail": "HMA55 3根斜率 -1.18 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -3.17 ATR"
+       "detail": "收盘距 KAMA30 -2.06 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.67 / VI- 1.29"
+       "detail": "VI+ 0.74 / VI- 1.29"
       },
       {
        "name": "Keltner位置",
@@ -2523,11 +2523,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 1.90"
+       "detail": "未突破，量比 1.62"
       }
      ],
-     "last_close": 56.29,
-     "last_candle_t": 1796428800,
+     "last_close": 54.17,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Gate.io"
     },
@@ -3309,7 +3309,7 @@
      "source": "Gate.io 日线重采样（自然月）"
     }
    },
-   "snapshot_price": 58.01,
+   "snapshot_price": 55.61,
    "snapshot_price_source": "Gate.io ticker（生成时刻现价）",
    "price_source": "Gate.io",
    "spark_1d": [
@@ -3382,12 +3382,12 @@
    "timeframes": {
     "4h": {
      "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -21.20，无连续收敛/放大",
+     "momentum_basis": "MACD 柱 -19.60，无连续收敛/放大",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
-      "pos": 4,
-      "neg": 16,
+      "pos": 3,
+      "neg": 17,
       "valid": 21
      },
      "trend_votes": {
@@ -3396,72 +3396,72 @@
       "valid": 18
      },
      "macd": {
-      "dif": -26.31,
-      "dea": -15.71,
-      "hist": -21.2,
+      "dif": -32.83,
+      "dea": -23.03,
+      "hist": -19.6,
       "hist5": [
-       -11.82,
-       -11.13,
-       -11.88,
        -18.26,
-       -21.2
+       -21.2,
+       -19.88,
+       -19.09,
+       -19.6
       ],
-      "cross_bars_ago": 13,
+      "cross_bars_ago": 16,
       "cross_kind": "死叉"
      },
-     "sma50": 542.92,
-     "sma200": 606.11,
-     "atr_pct": 4.5,
-     "vol20_pct": 3.03,
-     "maxdd120_pct": -28.11,
+     "sma50": 535.07,
+     "sma200": 601.88,
+     "atr_pct": 4.85,
+     "vol20_pct": 3.2,
+     "maxdd120_pct": -30.77,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -26.31 / DEA -15.71 / 柱 -21.20"
+       "detail": "MACD DIF -32.83 / DEA -23.03 / 柱 -19.60"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 18.3"
+       "detail": "RSI14 21.1"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -15.97%"
+       "detail": "ROC10 -20.34%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -20.98%"
+       "detail": "ROC60 -22.98%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 19 / %D 14"
+       "vote": -1,
+       "detail": "随机 %K 11 / %D 20"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -195"
+       "detail": "CCI20 -150"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 36 / 下 96"
+       "detail": "Aroon 上 24 / 下 84"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 53 / +DI 5 / -DI 52"
+       "detail": "ADX 64 / +DI 7 / -DI 48"
       },
       {
        "name": "OBV量能",
@@ -3473,25 +3473,25 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 523.54 / SMA50 542.92"
+       "detail": "SMA20 502.96 / SMA50 535.07"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 542.92 / SMA200 606.11"
+       "detail": "SMA50 535.07 / SMA200 601.88"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 490.65 / EMA26 516.96"
+       "detail": "EMA12 466.00 / EMA26 498.83"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -3.28"
+       "detail": "EWMAC16/64 标准化 -4.29"
       },
       {
        "name": "唐奇安20",
@@ -3503,139 +3503,139 @@
        "name": "Supertrend",
        "cat": "trend",
        "vote": -1,
-       "detail": "Supertrend ATR带 360.77~493.43"
+       "detail": "Supertrend ATR带 351.28~485.42"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 520.34"
+       "detail": "PSAR 空头侧 481.37"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 486.20 / 云底 474.90"
+       "detail": "一目 云顶 486.20 / 云底 471.75"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -5.15"
+       "detail": "线性回归50 标准化斜率 -7.46"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 542.92"
+       "detail": "价 / SMA50 535.07"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 606.11"
+       "detail": "价 / SMA200 601.88"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -27.7%"
+       "detail": "TSMOM120 -30.0%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 523.54"
+       "detail": "布林中轨 502.96"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -105.71 / 信号 -52.98"
+       "detail": "KST -151.89 / 信号 -91.36"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 43.6%"
+       "detail": "距 250 根新高回撤 45.7%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.06（反向）"
+       "detail": "%B 0.04（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
-       "vote": 1,
-       "detail": "Z -2.24（反向）"
+       "vote": 0,
+       "detail": "Z -1.83（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 1,
-       "detail": "RSI 18 极端反转读法"
+       "detail": "RSI 21 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "60根收益偏度 -2.87（反向）"
+       "detail": "60根收益偏度 -2.38（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 89%"
+       "detail": "下行波动占比 87%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.39"
+       "detail": "价量相关 -0.55"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -3.58 ATR"
+       "detail": "收盘距 VWAP20 -3.18 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.258"
+       "detail": "CMF -0.233"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 19"
+       "detail": "MFI 20"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.26"
+       "detail": "A/D 20根归一斜率 -0.23"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -1.06 ATR"
+       "detail": "HMA55 3根斜率 -1.41 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -2.99 ATR"
+       "detail": "收盘距 KAMA30 -2.07 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.57 / VI- 1.40"
+       "detail": "VI+ 0.63 / VI- 1.37"
       },
       {
        "name": "Keltner位置",
@@ -3647,11 +3647,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 2.53"
+       "detail": "未突破，量比 2.32"
       }
      ],
-     "last_close": 429.5,
-     "last_candle_t": 1796428800,
+     "last_close": 413.6,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Gate.io"
     },
@@ -4433,7 +4433,7 @@
      "source": "Gate.io 日线重采样（自然月）"
     }
    },
-   "snapshot_price": 444.2,
+   "snapshot_price": 421.2,
    "snapshot_price_source": "Gate.io ticker（生成时刻现价）",
    "price_source": "Gate.io",
    "spark_1d": [
@@ -4505,87 +4505,87 @@
    "symbol": "XRP",
    "timeframes": {
     "4h": {
-     "momentum_dir": "偏空",
-     "momentum_basis": "MACD 死叉且柱连续放大向下，柱 -0.03",
+     "momentum_dir": "中性",
+     "momentum_basis": "MACD 柱 -0.03，无连续收敛/放大",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
-      "pos": 4,
-      "neg": 15,
+      "pos": 2,
+      "neg": 16,
       "valid": 21
      },
      "trend_votes": {
-      "pos": 0,
-      "neg": 17,
+      "pos": 1,
+      "neg": 16,
       "valid": 18
      },
      "macd": {
       "dif": -0.05,
-      "dea": -0.03,
+      "dea": -0.04,
       "hist": -0.03,
       "hist5": [
-       -0.02,
-       -0.02,
+       -0.03,
+       -0.03,
        -0.03,
        -0.03,
        -0.03
       ],
-      "cross_bars_ago": 16,
+      "cross_bars_ago": 19,
       "cross_kind": "死叉"
      },
-     "sma50": 0.92,
-     "sma200": 1.02,
-     "atr_pct": 4.74,
-     "vol20_pct": 1.9,
-     "maxdd120_pct": -28.15,
+     "sma50": 0.9,
+     "sma200": 1.01,
+     "atr_pct": 5.09,
+     "vol20_pct": 2.24,
+     "maxdd120_pct": -29.14,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -0.05 / DEA -0.03 / 柱 -0.03"
+       "detail": "MACD DIF -0.05 / DEA -0.04 / 柱 -0.03"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 13.3"
+       "detail": "RSI14 20.2"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -17.30%"
+       "detail": "ROC10 -16.54%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -21.83%"
+       "detail": "ROC60 -21.33%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 25 / %D 19"
+       "vote": -1,
+       "detail": "随机 %K 25 / %D 30"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -172"
+       "detail": "CCI20 -118"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 12 / 下 96"
+       "detail": "Aroon 上 12 / 下 84"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 68 / +DI 2 / -DI 50"
+       "detail": "ADX 77 / +DI 6 / -DI 44"
       },
       {
        "name": "OBV量能",
@@ -4597,25 +4597,25 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 0.87 / SMA50 0.92"
+       "detail": "SMA20 0.84 / SMA50 0.90"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 0.92 / SMA200 1.02"
+       "detail": "SMA50 0.90 / SMA200 1.01"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 0.81 / EMA26 0.86"
+       "detail": "EMA12 0.78 / EMA26 0.84"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -5.62"
+       "detail": "EWMAC16/64 标准化 -6.21"
       },
       {
        "name": "唐奇安20",
@@ -4627,139 +4627,139 @@
        "name": "Supertrend",
        "cat": "trend",
        "vote": -1,
-       "detail": "Supertrend ATR带 0.61~0.84"
+       "detail": "Supertrend ATR带 0.61~0.85"
       },
       {
        "name": "PSAR",
        "cat": "trend",
-       "vote": -1,
-       "detail": "PSAR 空头侧 0.81"
+       "vote": 1,
+       "detail": "PSAR 多头侧 0.65"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 0.82 / 云底 0.79"
+       "detail": "一目 云顶 0.82 / 云底 0.78"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -11.08"
+       "detail": "线性回归50 标准化斜率 -12.38"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 0.92"
+       "detail": "价 / SMA50 0.90"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 1.02"
+       "detail": "价 / SMA200 1.01"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -25.6%"
+       "detail": "TSMOM120 -25.9%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 0.87"
+       "detail": "布林中轨 0.84"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -125.11 / 信号 -72.06"
+       "detail": "KST -163.55 / 信号 -109.73"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 46.4%"
+       "detail": "距 250 根新高回撤 47.2%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.03（反向）"
+       "detail": "%B 0.09（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
-       "vote": 1,
-       "detail": "Z -2.12（反向）"
+       "vote": 0,
+       "detail": "Z -1.64（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 1,
-       "detail": "RSI 13 极端反转读法"
+       "detail": "RSI 20 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
-       "vote": 1,
-       "detail": "60根收益偏度 -0.61（反向）"
+       "vote": 0,
+       "detail": "60根收益偏度 -0.36（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 87%"
+       "detail": "下行波动占比 81%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": 0,
-       "detail": "价量相关 -0.21"
+       "detail": "价量相关 -0.22"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -3.55 ATR"
+       "detail": "收盘距 VWAP20 -2.81 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.369"
+       "detail": "CMF -0.360"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 7"
+       "detail": "MFI 19"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.37"
+       "detail": "A/D 20根归一斜率 -0.36"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -1.15 ATR"
+       "detail": "HMA55 3根斜率 -1.28 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -1.76 ATR"
+       "detail": "收盘距 KAMA30 -1.16 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.60 / VI- 1.35"
+       "detail": "VI+ 0.70 / VI- 1.27"
       },
       {
        "name": "Keltner位置",
@@ -4771,11 +4771,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 1.48"
+       "detail": "未突破，量比 2.55"
       }
      ],
-     "last_close": 0.7199,
-     "last_candle_t": 1796428800,
+     "last_close": 0.71,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Gate.io"
     },
@@ -5557,7 +5557,7 @@
      "source": "Gate.io 日线重采样（自然月）"
     }
    },
-   "snapshot_price": 0.7497,
+   "snapshot_price": 0.7276,
    "snapshot_price_source": "Gate.io ticker（生成时刻现价）",
    "price_source": "Gate.io",
    "spark_1d": [
@@ -5629,8 +5629,8 @@
    "symbol": "DOGE",
    "timeframes": {
     "4h": {
-     "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -0.00，无连续收敛/放大",
+     "momentum_dir": "偏空",
+     "momentum_basis": "MACD 死叉且柱连续放大向下，柱 -0.00",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
@@ -5640,7 +5640,7 @@
      },
      "trend_votes": {
       "pos": 0,
-      "neg": 17,
+      "neg": 18,
       "valid": 18
      },
      "macd": {
@@ -5654,14 +5654,14 @@
        -0.0,
        -0.0
       ],
-      "cross_bars_ago": 15,
+      "cross_bars_ago": 18,
       "cross_kind": "死叉"
      },
      "sma50": 0.06,
      "sma200": 0.06,
-     "atr_pct": 5.39,
-     "vol20_pct": 3.43,
-     "maxdd120_pct": -24.93,
+     "atr_pct": 5.88,
+     "vol20_pct": 3.59,
+     "maxdd120_pct": -29.98,
      "factors": [
       {
        "name": "MACD",
@@ -5673,43 +5673,43 @@
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 20.6"
+       "detail": "RSI14 19.6"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -15.99%"
+       "detail": "ROC10 -25.03%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -17.00%"
+       "detail": "ROC60 -20.80%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
        "vote": -1,
-       "detail": "随机 %K 15 / %D 20"
+       "detail": "随机 %K 5 / %D 12"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -289"
+       "detail": "CCI20 -176"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 4 / 下 96"
+       "detail": "Aroon 上 24 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 42 / +DI 6 / -DI 45"
+       "detail": "ADX 56 / +DI 5 / -DI 46"
       },
       {
        "name": "OBV量能",
@@ -5721,7 +5721,7 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 0.06 / SMA50 0.06"
+       "detail": "SMA20 0.05 / SMA50 0.06"
       },
       {
        "name": "SMA50/200",
@@ -5733,13 +5733,13 @@
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 0.05 / EMA26 0.06"
+       "detail": "EMA12 0.05 / EMA26 0.05"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -1.86"
+       "detail": "EWMAC16/64 标准化 -3.31"
       },
       {
        "name": "唐奇安20",
@@ -5751,13 +5751,13 @@
        "name": "Supertrend",
        "cat": "trend",
        "vote": -1,
-       "detail": "Supertrend ATR带 0.04~0.05"
+       "detail": "Supertrend ATR带 0.03~0.05"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 0.06"
+       "detail": "PSAR 空头侧 0.05"
       },
       {
        "name": "一目均衡",
@@ -5769,7 +5769,7 @@
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -2.47"
+       "detail": "线性回归50 标准化斜率 -5.24"
       },
       {
        "name": "价vsSMA50",
@@ -5787,55 +5787,55 @@
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -23.0%"
+       "detail": "TSMOM120 -27.8%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 0.06"
+       "detail": "布林中轨 0.05"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -70.46 / 信号 -30.00"
+       "detail": "KST -124.09 / 信号 -62.38"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 44.3%"
+       "detail": "距 250 根新高回撤 48.1%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.21（反向）"
+       "detail": "%B -0.05（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "Z -2.85（反向）"
+       "detail": "Z -2.18（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 1,
-       "detail": "RSI 21 极端反转读法"
+       "detail": "RSI 20 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "60根收益偏度 -2.62（反向）"
+       "detail": "60根收益偏度 -2.30（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 81%"
+       "detail": "下行波动占比 83%"
       },
       {
        "name": "价量相关20",
@@ -5853,37 +5853,37 @@
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.293"
+       "detail": "CMF -0.338"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 28"
+       "detail": "MFI 30"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.29"
+       "detail": "A/D 20根归一斜率 -0.34"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.65 ATR"
+       "detail": "HMA55 3根斜率 -1.22 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -3.47 ATR"
+       "detail": "收盘距 KAMA30 -2.15 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.65 / VI- 1.30"
+       "detail": "VI+ 0.68 / VI- 1.30"
       },
       {
        "name": "Keltner位置",
@@ -5894,12 +5894,12 @@
       {
        "name": "放量突破",
        "cat": "trend",
-       "vote": 0,
-       "detail": "未突破，量比 2.31"
+       "vote": -1,
+       "detail": "创20根新低，量比 2.66"
       }
      ],
-     "last_close": 0.04535,
-     "last_candle_t": 1796428800,
+     "last_close": 0.0423,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Gate.io"
     },
@@ -6681,7 +6681,7 @@
      "source": "Gate.io 日线重采样（自然月）"
     }
    },
-   "snapshot_price": 0.04664,
+   "snapshot_price": 0.04361,
    "snapshot_price_source": "Gate.io ticker（生成时刻现价）",
    "price_source": "Gate.io",
    "spark_1d": [
@@ -6758,8 +6758,8 @@
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
-      "pos": 4,
-      "neg": 15,
+      "pos": 3,
+      "neg": 17,
       "valid": 21
      },
      "trend_votes": {
@@ -6778,14 +6778,14 @@
        -0.0,
        -0.0
       ],
-      "cross_bars_ago": 14,
+      "cross_bars_ago": 17,
       "cross_kind": "死叉"
      },
      "sma50": 0.14,
      "sma200": 0.16,
-     "atr_pct": 5.29,
-     "vol20_pct": 2.77,
-     "maxdd120_pct": -23.48,
+     "atr_pct": 5.44,
+     "vol20_pct": 2.92,
+     "maxdd120_pct": -25.02,
      "factors": [
       {
        "name": "MACD",
@@ -6797,43 +6797,43 @@
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 22.5"
+       "detail": "RSI14 25.2"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -12.95%"
+       "detail": "ROC10 -17.22%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -16.91%"
+       "detail": "ROC60 -16.17%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 23 / %D 23"
+       "vote": -1,
+       "detail": "随机 %K 19 / %D 27"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -257"
+       "detail": "CCI20 -158"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 12 / 下 96"
+       "detail": "Aroon 上 8 / 下 84"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 49 / +DI 5 / -DI 41"
+       "detail": "ADX 59 / +DI 6 / -DI 39"
       },
       {
        "name": "OBV量能",
@@ -6863,7 +6863,7 @@
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -2.50"
+       "detail": "EWMAC16/64 标准化 -3.52"
       },
       {
        "name": "唐奇安20",
@@ -6893,7 +6893,7 @@
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -4.47"
+       "detail": "线性回归50 标准化斜率 -6.05"
       },
       {
        "name": "价vsSMA50",
@@ -6911,7 +6911,7 @@
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -21.1%"
+       "detail": "TSMOM120 -23.9%"
       },
       {
        "name": "布林中轨",
@@ -6923,91 +6923,91 @@
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -75.21 / 信号 -40.64"
+       "detail": "KST -110.92 / 信号 -66.51"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 43.4%"
+       "detail": "距 250 根新高回撤 44.5%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.16（反向）"
+       "detail": "%B 0.02（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
-       "vote": 1,
-       "detail": "Z -2.64（反向）"
+       "vote": 0,
+       "detail": "Z -1.93（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 1,
-       "detail": "RSI 22 极端反转读法"
+       "detail": "RSI 25 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "60根收益偏度 -1.26（反向）"
+       "detail": "60根收益偏度 -1.13（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 76%"
+       "detail": "下行波动占比 74%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "价量相关 -0.28"
+       "vote": -1,
+       "detail": "价量相关 -0.31"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -2.96 ATR"
+       "detail": "收盘距 VWAP20 -2.75 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.196"
+       "detail": "CMF -0.169"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 22"
+       "detail": "MFI 25"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.20"
+       "detail": "A/D 20根归一斜率 -0.17"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.57 ATR"
+       "detail": "HMA55 3根斜率 -0.94 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -2.76 ATR"
+       "detail": "收盘距 KAMA30 -1.75 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.71 / VI- 1.25"
+       "detail": "VI+ 0.76 / VI- 1.23"
       },
       {
        "name": "Keltner位置",
@@ -7019,11 +7019,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 1.61"
+       "detail": "未突破，量比 1.85"
       }
      ],
-     "last_close": 0.11892,
-     "last_candle_t": 1796428800,
+     "last_close": 0.11653,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Gate.io"
     },
@@ -7805,7 +7805,7 @@
      "source": "Gate.io 日线重采样（自然月）"
     }
    },
-   "snapshot_price": 0.12346,
+   "snapshot_price": 0.12056,
    "snapshot_price_source": "Gate.io ticker（生成时刻现价）",
    "price_source": "Gate.io",
    "spark_1d": [
@@ -7878,12 +7878,12 @@
    "timeframes": {
     "4h": {
      "momentum_dir": "偏空",
-     "momentum_basis": "MACD 死叉且柱连续放大向下，柱 -0.23",
+     "momentum_basis": "MACD 死叉且柱连续放大向下，柱 -0.28",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
       "pos": 4,
-      "neg": 16,
+      "neg": 17,
       "valid": 21
      },
      "trend_votes": {
@@ -7892,72 +7892,72 @@
       "valid": 18
      },
      "macd": {
-      "dif": -0.32,
-      "dea": -0.21,
-      "hist": -0.23,
+      "dif": -0.44,
+      "dea": -0.3,
+      "hist": -0.28,
       "hist5": [
-       -0.07,
-       -0.08,
-       -0.09,
        -0.17,
-       -0.23
+       -0.23,
+       -0.23,
+       -0.24,
+       -0.28
       ],
-      "cross_bars_ago": 20,
+      "cross_bars_ago": 23,
       "cross_kind": "死叉"
      },
-     "sma50": 8.96,
-     "sma200": 9.61,
-     "atr_pct": 4.57,
-     "vol20_pct": 2.59,
-     "maxdd120_pct": -22.94,
+     "sma50": 8.83,
+     "sma200": 9.55,
+     "atr_pct": 5.03,
+     "vol20_pct": 2.87,
+     "maxdd120_pct": -27.48,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -0.32 / DEA -0.21 / 柱 -0.23"
+       "detail": "MACD DIF -0.44 / DEA -0.30 / 柱 -0.28"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 22.5"
+       "detail": "RSI14 21.6"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -11.41%"
+       "detail": "ROC10 -18.99%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -16.02%"
+       "detail": "ROC60 -19.47%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 22 / %D 21"
+       "vote": -1,
+       "detail": "随机 %K 5 / %D 20"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -257"
+       "detail": "CCI20 -177"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 4 / 下 96"
+       "detail": "Aroon 上 4 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 48 / +DI 5 / -DI 42"
+       "detail": "ADX 58 / +DI 4 / -DI 43"
       },
       {
        "name": "OBV量能",
@@ -7969,103 +7969,103 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 8.56 / SMA50 8.96"
+       "detail": "SMA20 8.32 / SMA50 8.83"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 8.96 / SMA200 9.61"
+       "detail": "SMA50 8.83 / SMA200 9.55"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 8.23 / EMA26 8.56"
+       "detail": "EMA12 7.86 / EMA26 8.30"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -2.79"
+       "detail": "EWMAC16/64 标准化 -3.81"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 8.07"
+       "detail": "唐奇安20 中轨 7.98"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
        "vote": -1,
-       "detail": "Supertrend ATR带 6.26~8.53"
+       "detail": "Supertrend ATR带 5.98~8.28"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 8.41"
+       "detail": "PSAR 空头侧 7.90"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 8.32 / 云底 8.04"
+       "detail": "一目 云顶 8.29 / 云底 7.95"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -6.60"
+       "detail": "线性回归50 标准化斜率 -8.19"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 8.96"
+       "detail": "价 / SMA50 8.83"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 9.61"
+       "detail": "价 / SMA200 9.55"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -18.9%"
+       "detail": "TSMOM120 -24.4%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 8.56"
+       "detail": "布林中轨 8.32"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -87.62 / 信号 -61.99"
+       "detail": "KST -120.40 / 信号 -82.19"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 38.4%"
+       "detail": "距 250 根新高回撤 42.0%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.17（反向）"
+       "detail": "%B -0.07（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "Z -2.67（反向）"
+       "detail": "Z -2.28（反向）"
       },
       {
        "name": "RSI反转",
@@ -8077,61 +8077,61 @@
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "60根收益偏度 -0.81（反向）"
+       "detail": "60根收益偏度 -0.86（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 76%"
+       "detail": "下行波动占比 79%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.44"
+       "detail": "价量相关 -0.46"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -3.15 ATR"
+       "detail": "收盘距 VWAP20 -3.61 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.187"
+       "detail": "CMF -0.181"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 25"
+       "detail": "MFI 27"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.19"
+       "detail": "A/D 20根归一斜率 -0.18"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.65 ATR"
+       "detail": "HMA55 3根斜率 -0.99 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -3.02 ATR"
+       "detail": "收盘距 KAMA30 -2.23 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.69 / VI- 1.26"
+       "detail": "VI+ 0.72 / VI- 1.25"
       },
       {
        "name": "Keltner位置",
@@ -8143,11 +8143,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 0.77"
+       "detail": "未突破，量比 1.24"
       }
      ],
-     "last_close": 7.399,
-     "last_candle_t": 1796428800,
+     "last_close": 6.963,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Gate.io"
     },
@@ -8929,7 +8929,7 @@
      "source": "Gate.io 日线重采样（自然月）"
     }
    },
-   "snapshot_price": 7.6,
+   "snapshot_price": 7.181,
    "snapshot_price_source": "Gate.io ticker（生成时刻现价）",
    "price_source": "Gate.io",
    "spark_1d": [
@@ -9001,13 +9001,13 @@
    "symbol": "AVAX",
    "timeframes": {
     "4h": {
-     "momentum_dir": "偏空",
-     "momentum_basis": "MACD 死叉且柱连续放大向下，柱 -0.17",
+     "momentum_dir": "中性",
+     "momentum_basis": "MACD 柱 -0.18，无连续收敛/放大",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
       "pos": 4,
-      "neg": 15,
+      "neg": 16,
       "valid": 21
      },
      "trend_votes": {
@@ -9016,30 +9016,30 @@
       "valid": 18
      },
      "macd": {
-      "dif": -0.22,
-      "dea": -0.14,
-      "hist": -0.17,
+      "dif": -0.29,
+      "dea": -0.2,
+      "hist": -0.18,
       "hist5": [
-       -0.06,
-       -0.07,
-       -0.07,
        -0.13,
-       -0.17
+       -0.17,
+       -0.17,
+       -0.17,
+       -0.18
       ],
-      "cross_bars_ago": 14,
+      "cross_bars_ago": 17,
       "cross_kind": "死叉"
      },
-     "sma50": 6.39,
-     "sma200": 7.33,
-     "atr_pct": 4.74,
-     "vol20_pct": 2.75,
-     "maxdd120_pct": -26.64,
+     "sma50": 6.31,
+     "sma200": 7.28,
+     "atr_pct": 5.0,
+     "vol20_pct": 2.93,
+     "maxdd120_pct": -29.56,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -0.22 / DEA -0.14 / 柱 -0.17"
+       "detail": "MACD DIF -0.29 / DEA -0.20 / 柱 -0.18"
       },
       {
        "name": "RSI",
@@ -9051,37 +9051,37 @@
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -10.41%"
+       "detail": "ROC10 -17.43%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -17.88%"
+       "detail": "ROC60 -19.08%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 25 / %D 24"
+       "vote": -1,
+       "detail": "随机 %K 12 / %D 24"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -233"
+       "detail": "CCI20 -169"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 4 / 下 96"
+       "detail": "Aroon 上 4 / 下 84"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 48 / +DI 6 / -DI 40"
+       "detail": "ADX 53 / +DI 6 / -DI 41"
       },
       {
        "name": "OBV量能",
@@ -9093,103 +9093,103 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 6.18 / SMA50 6.39"
+       "detail": "SMA20 6.00 / SMA50 6.31"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 6.39 / SMA200 7.33"
+       "detail": "SMA50 6.31 / SMA200 7.28"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 5.93 / EMA26 6.15"
+       "detail": "EMA12 5.69 / EMA26 5.98"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -2.96"
+       "detail": "EWMAC16/64 标准化 -3.85"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 5.82"
+       "detail": "唐奇安20 中轨 5.77"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
        "vote": -1,
-       "detail": "Supertrend ATR带 4.48~6.20"
+       "detail": "Supertrend ATR带 4.34~6.03"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 6.06"
+       "detail": "PSAR 空头侧 5.74"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 5.90 / 云底 5.76"
+       "detail": "一目 云顶 5.90 / 云底 5.71"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -4.93"
+       "detail": "线性回归50 标准化斜率 -6.47"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 6.39"
+       "detail": "价 / SMA50 6.31"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 7.33"
+       "detail": "价 / SMA200 7.28"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -25.1%"
+       "detail": "TSMOM120 -28.3%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 6.18"
+       "detail": "布林中轨 6.00"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -77.01 / 信号 -47.51"
+       "detail": "KST -110.59 / 信号 -70.58"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 41.6%"
+       "detail": "距 250 根新高回撤 43.9%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.12（反向）"
+       "detail": "%B -0.02（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "Z -2.50（反向）"
+       "detail": "Z -2.06（反向）"
       },
       {
        "name": "RSI反转",
@@ -9201,61 +9201,61 @@
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "60根收益偏度 -0.86（反向）"
+       "detail": "60根收益偏度 -0.79（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 71%"
+       "detail": "下行波动占比 72%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.59"
+       "detail": "价量相关 -0.68"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -1.65 ATR"
+       "detail": "收盘距 VWAP20 -1.46 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.075"
+       "detail": "CMF -0.096"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 13"
+       "detail": "MFI 16"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": 0,
-       "detail": "A/D 20根归一斜率 -0.08"
+       "detail": "A/D 20根归一斜率 -0.10"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.61 ATR"
+       "detail": "HMA55 3根斜率 -0.94 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -2.82 ATR"
+       "detail": "收盘距 KAMA30 -2.04 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.71 / VI- 1.25"
+       "detail": "VI+ 0.76 / VI- 1.24"
       },
       {
        "name": "Keltner位置",
@@ -9267,11 +9267,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 9.51"
+       "detail": "未突破，量比 6.47"
       }
      ],
-     "last_close": 5.361,
-     "last_candle_t": 1796428800,
+     "last_close": 5.148,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Gate.io"
     },
@@ -10053,7 +10053,7 @@
      "source": "Gate.io 日线重采样（自然月）"
     }
    },
-   "snapshot_price": 5.509,
+   "snapshot_price": 5.284,
    "snapshot_price_source": "Gate.io ticker（生成时刻现价）",
    "price_source": "Gate.io",
    "spark_1d": [
@@ -10125,87 +10125,87 @@
    "symbol": "LTC",
    "timeframes": {
     "4h": {
-     "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -1.31，无连续收敛/放大",
+     "momentum_dir": "偏空",
+     "momentum_basis": "MACD 死叉且柱连续放大向下，柱 -1.53",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
       "pos": 4,
-      "neg": 16,
+      "neg": 17,
       "valid": 21
      },
      "trend_votes": {
-      "pos": 1,
-      "neg": 16,
+      "pos": 0,
+      "neg": 17,
       "valid": 18
      },
      "macd": {
-      "dif": -1.86,
-      "dea": -1.21,
-      "hist": -1.31,
+      "dif": -2.5,
+      "dea": -1.74,
+      "hist": -1.53,
       "hist5": [
-       -0.51,
-       -0.51,
-       -0.54,
        -1.08,
-       -1.31
+       -1.31,
+       -1.35,
+       -1.37,
+       -1.53
       ],
-      "cross_bars_ago": 39,
+      "cross_bars_ago": 42,
       "cross_kind": "死叉"
      },
-     "sma50": 42.34,
-     "sma200": 46.13,
-     "atr_pct": 4.52,
-     "vol20_pct": 2.8,
-     "maxdd120_pct": -25.47,
+     "sma50": 41.66,
+     "sma200": 45.79,
+     "atr_pct": 4.92,
+     "vol20_pct": 2.94,
+     "maxdd120_pct": -31.06,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -1.86 / DEA -1.21 / 柱 -1.31"
+       "detail": "MACD DIF -2.50 / DEA -1.74 / 柱 -1.53"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 19.1"
+       "detail": "RSI14 15.0"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -13.78%"
+       "detail": "ROC10 -21.66%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -16.35%"
+       "detail": "ROC60 -22.07%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 25 / %D 17"
+       "vote": -1,
+       "detail": "随机 %K 3 / %D 17"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -230"
+       "detail": "CCI20 -171"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 4 / 下 96"
+       "detail": "Aroon 上 4 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 65 / +DI 3 / -DI 48"
+       "detail": "ADX 73 / +DI 3 / -DI 51"
       },
       {
        "name": "OBV量能",
@@ -10217,169 +10217,169 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 40.11 / SMA50 42.34"
+       "detail": "SMA20 38.61 / SMA50 41.66"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 42.34 / SMA200 46.13"
+       "detail": "SMA50 41.66 / SMA200 45.79"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 38.14 / EMA26 40.00"
+       "detail": "EMA12 36.03 / EMA26 38.53"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -3.23"
+       "detail": "EWMAC16/64 标准化 -4.66"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 37.47"
+       "detail": "唐奇安20 中轨 37.27"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
-       "vote": 1,
-       "detail": "Supertrend ATR带 28.56~38.93"
+       "vote": -1,
+       "detail": "Supertrend ATR带 27.16~37.33"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 40.47"
+       "detail": "PSAR 空头侧 38.89"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 38.42 / 云底 37.00"
+       "detail": "一目 云顶 38.41 / 云底 36.57"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -7.43"
+       "detail": "线性回归50 标准化斜率 -10.31"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 42.34"
+       "detail": "价 / SMA50 41.66"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 46.13"
+       "detail": "价 / SMA200 45.79"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -24.3%"
+       "detail": "TSMOM120 -29.9%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 40.11"
+       "detail": "布林中轨 38.61"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -109.91 / 信号 -75.29"
+       "detail": "KST -149.77 / 信号 -102.10"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 43.2%"
+       "detail": "距 250 根新高回撤 47.5%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.09（反向）"
+       "detail": "%B -0.04（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "Z -2.38（反向）"
+       "detail": "Z -2.15（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 1,
-       "detail": "RSI 19 极端反转读法"
+       "detail": "RSI 15 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "60根收益偏度 -2.55（反向）"
+       "detail": "60根收益偏度 -2.25（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 86%"
+       "detail": "下行波动占比 88%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.45"
+       "detail": "价量相关 -0.49"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -3.25 ATR"
+       "detail": "收盘距 VWAP20 -3.79 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.253"
+       "detail": "CMF -0.322"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 27"
+       "detail": "MFI 28"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.25"
+       "detail": "A/D 20根归一斜率 -0.32"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.86 ATR"
+       "detail": "HMA55 3根斜率 -1.29 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -2.56 ATR"
+       "detail": "收盘距 KAMA30 -1.74 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.62 / VI- 1.33"
+       "detail": "VI+ 0.67 / VI- 1.32"
       },
       {
        "name": "Keltner位置",
@@ -10391,11 +10391,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 1.87"
+       "detail": "未突破，量比 2.22"
       }
      ],
-     "last_close": 33.98,
-     "last_candle_t": 1796428800,
+     "last_close": 31.43,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Gate.io"
     },
@@ -11177,7 +11177,7 @@
      "source": "Gate.io 日线重采样（自然月）"
     }
    },
-   "snapshot_price": 34.27,
+   "snapshot_price": 32.37,
    "snapshot_price_source": "Gate.io ticker（生成时刻现价）",
    "price_source": "Gate.io",
    "spark_1d": [
@@ -11250,86 +11250,86 @@
    "timeframes": {
     "4h": {
      "momentum_dir": "偏多",
-     "momentum_basis": "MACD 金叉状态，柱 +0.07",
+     "momentum_basis": "MACD 金叉状态，柱 +0.43",
      "trend_dir": "偏空",
      "call_dir": "中性",
      "momentum_votes": {
-      "pos": 2,
-      "neg": 13,
+      "pos": 3,
+      "neg": 12,
       "valid": 21
      },
      "trend_votes": {
-      "pos": 2,
-      "neg": 14,
+      "pos": 1,
+      "neg": 15,
       "valid": 18
      },
      "macd": {
-      "dif": -2.18,
-      "dea": -2.22,
-      "hist": 0.07,
+      "dif": -1.88,
+      "dea": -2.09,
+      "hist": 0.43,
       "hist5": [
-       -0.52,
-       -0.28,
-       -0.23,
        -0.18,
-       0.07
+       0.07,
+       0.22,
+       0.37,
+       0.43
       ],
-      "cross_bars_ago": 0,
+      "cross_bars_ago": 3,
       "cross_kind": "金叉"
      },
-     "sma50": 354.15,
-     "sma200": 350.46,
-     "atr_pct": 0.72,
-     "vol20_pct": 0.45,
-     "maxdd120_pct": -3.61,
+     "sma50": 353.48,
+     "sma200": 350.49,
+     "atr_pct": 0.73,
+     "vol20_pct": 0.44,
+     "maxdd120_pct": -3.76,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": 1,
-       "detail": "MACD DIF -2.18 / DEA -2.22 / 柱 +0.07"
+       "detail": "MACD DIF -1.88 / DEA -2.09 / 柱 +0.43"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 41.2"
+       "detail": "RSI14 39.9"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": 0,
-       "detail": "ROC10 -0.24%"
+       "detail": "ROC10 -0.06%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
-       "vote": -1,
-       "detail": "ROC60 -1.80%"
+       "vote": 0,
+       "detail": "ROC60 +0.04%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 35 / %D 24"
+       "vote": -1,
+       "detail": "随机 %K 34 / %D 35"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": 0,
-       "detail": "CCI20 -69"
+       "detail": "CCI20 -57"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 4 / 下 64"
+       "detail": "Aroon 上 24 / 下 52"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 46 / +DI 15 / -DI 28"
+       "detail": "ADX 41 / +DI 17 / -DI 22"
       },
       {
        "name": "OBV量能",
@@ -11341,25 +11341,25 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 349.10 / SMA50 354.15"
+       "detail": "SMA20 348.23 / SMA50 353.48"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": 1,
-       "detail": "SMA50 354.15 / SMA200 350.46"
+       "detail": "SMA50 353.48 / SMA200 350.49"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 347.58 / EMA26 349.76"
+       "detail": "EMA12 347.28 / EMA26 349.16"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -2.61"
+       "detail": "EWMAC16/64 标准化 -2.64"
       },
       {
        "name": "唐奇安20",
@@ -11370,38 +11370,38 @@
       {
        "name": "Supertrend",
        "cat": "trend",
-       "vote": 1,
-       "detail": "Supertrend ATR带 338.43~354.10"
+       "vote": -1,
+       "detail": "Supertrend ATR带 338.78~354.35"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 351.40"
+       "detail": "PSAR 空头侧 350.58"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 352.40 / 云底 349.17"
+       "detail": "一目 云顶 352.40 / 云底 348.73"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -10.01"
+       "detail": "线性回归50 标准化斜率 -10.85"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 354.15"
+       "detail": "价 / SMA50 353.48"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 350.46"
+       "detail": "价 / SMA200 350.49"
       },
       {
        "name": "TSMOM120",
@@ -11413,43 +11413,43 @@
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 349.10"
+       "detail": "布林中轨 348.23"
       },
       {
        "name": "KST",
        "cat": "momentum",
-       "vote": -1,
-       "detail": "KST -24.56 / 信号 -23.01"
+       "vote": 1,
+       "detail": "KST -22.81 / 信号 -23.69"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": 1,
-       "detail": "距 250 根新高回撤 3.8%"
+       "detail": "距 250 根新高回撤 4.0%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "%B 0.33（反向）"
+       "detail": "%B 0.35（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "Z -0.66（反向）"
+       "detail": "Z -0.61（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 0,
-       "detail": "RSI 41 极端反转读法"
+       "detail": "RSI 40 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": -1,
-       "detail": "60根收益偏度 1.73（反向）"
+       "detail": "60根收益偏度 2.33（反向）"
       },
       {
        "name": "下行波动占比",
@@ -11461,49 +11461,49 @@
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.32"
+       "detail": "价量相关 -0.38"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -0.52 ATR"
+       "detail": "收盘距 VWAP20 -0.61 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.248"
+       "detail": "CMF -0.284"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 33"
+       "detail": "MFI 35"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.25"
+       "detail": "A/D 20根归一斜率 -0.28"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.55 ATR"
+       "detail": "HMA55 3根斜率 -0.33 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -0.58 ATR"
+       "detail": "收盘距 KAMA30 -0.76 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.84 / VI- 1.13"
+       "detail": "VI+ 0.88 / VI- 1.10"
       },
       {
        "name": "Keltner位置",
@@ -11515,11 +11515,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 0.75"
+       "detail": "未突破，量比 0.20"
       }
      ],
-     "last_close": 347.14,
-     "last_candle_t": 1796428800,
+     "last_close": 346.62,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Binance 币股（bStocks）"
     },
@@ -11775,7 +11775,7 @@
      "source": "Binance 币股（bStocks）"
     }
    },
-   "snapshot_price": 346.88,
+   "snapshot_price": 347.17,
    "snapshot_price_source": "Binance Vision ticker（生成时刻现价）",
    "price_source": "Binance 币股（bStocks）",
    "spark_1d": [
@@ -11847,87 +11847,87 @@
    "symbol": "AMZN",
    "timeframes": {
     "4h": {
-     "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -1.92，无连续收敛/放大",
+     "momentum_dir": "偏多",
+     "momentum_basis": "修复结构：柱连续 5 根收敛（-2→-2），DIF 上行向零轴回归",
      "trend_dir": "偏空",
-     "call_dir": "偏空",
+     "call_dir": "中性",
      "momentum_votes": {
-      "pos": 0,
-      "neg": 13,
+      "pos": 1,
+      "neg": 16,
       "valid": 21
      },
      "trend_votes": {
-      "pos": 3,
-      "neg": 11,
+      "pos": 2,
+      "neg": 14,
       "valid": 18
      },
      "macd": {
-      "dif": -1.29,
-      "dea": -0.33,
-      "hist": -1.92,
+      "dif": -1.7,
+      "dea": -0.93,
+      "hist": -1.54,
       "hist5": [
-       -2.01,
-       -2.21,
-       -2.07,
        -2.08,
-       -1.92
+       -1.92,
+       -1.68,
+       -1.57,
+       -1.54
       ],
-      "cross_bars_ago": 13,
+      "cross_bars_ago": 16,
       "cross_kind": "死叉"
      },
-     "sma50": 257.07,
-     "sma200": 258.59,
-     "atr_pct": 1.25,
-     "vol20_pct": 0.83,
-     "maxdd120_pct": -7.69,
+     "sma50": 257.23,
+     "sma200": 258.75,
+     "atr_pct": 1.15,
+     "vol20_pct": 0.81,
+     "maxdd120_pct": -8.38,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -1.29 / DEA -0.33 / 柱 -1.92"
+       "detail": "MACD DIF -1.70 / DEA -0.93 / 柱 -1.54"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 40.9"
+       "detail": "RSI14 37.4"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -1.94%"
+       "detail": "ROC10 -2.86%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "ROC60 +0.84%"
+       "vote": 1,
+       "detail": "ROC60 +6.09%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 17 / %D 10"
+       "vote": -1,
+       "detail": "随机 %K 12 / %D 13"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -129"
+       "detail": "CCI20 -115"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 40 / 下 100"
+       "detail": "Aroon 上 28 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "ADX 18 / +DI 17 / -DI 26"
+       "vote": -1,
+       "detail": "ADX 23 / +DI 15 / -DI 30"
       },
       {
        "name": "OBV量能",
@@ -11939,115 +11939,115 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": 1,
-       "detail": "SMA20 258.84 / SMA50 257.07"
+       "detail": "SMA20 257.43 / SMA50 257.23"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 257.07 / SMA200 258.59"
+       "detail": "SMA50 257.23 / SMA200 258.75"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 255.95 / EMA26 257.23"
+       "detail": "EMA12 254.55 / EMA26 256.25"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
-       "vote": 0,
-       "detail": "EWMAC16/64 标准化 -0.16"
+       "vote": -1,
+       "detail": "EWMAC16/64 标准化 -0.60"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 259.92"
+       "detail": "唐奇安20 中轨 259.24"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
-       "vote": 1,
-       "detail": "Supertrend ATR带 242.87~262.27"
+       "vote": -1,
+       "detail": "Supertrend ATR带 242.69~259.92"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 260.34"
+       "detail": "PSAR 空头侧 257.48"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 257.75 / 云底 256.43"
+       "detail": "一目 云顶 256.77 / 云底 256.70"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": 1,
-       "detail": "线性回归50 标准化斜率 +2.88"
+       "detail": "线性回归50 标准化斜率 +0.84"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 257.07"
+       "detail": "价 / SMA50 257.23"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 258.59"
+       "detail": "价 / SMA200 258.75"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
-       "vote": 0,
-       "detail": "TSMOM120 -3.7%"
+       "vote": -1,
+       "detail": "TSMOM120 -4.4%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 258.84"
+       "detail": "布林中轨 257.43"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -7.72 / 信号 8.31"
+       "detail": "KST -17.17 / 信号 -3.12"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": 0,
-       "detail": "距 250 根新高回撤 8.0%"
+       "detail": "距 250 根新高回撤 8.7%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "%B 0.15（反向）"
+       "detail": "%B 0.14（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "Z -1.42（反向）"
+       "detail": "Z -1.43（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 0,
-       "detail": "RSI 41 极端反转读法"
+       "detail": "RSI 37 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "60根收益偏度 0.27（反向）"
+       "vote": -1,
+       "detail": "60根收益偏度 1.46（反向）"
       },
       {
        "name": "下行波动占比",
@@ -12059,49 +12059,49 @@
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.38"
+       "detail": "价量相关 -0.35"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -1.87 ATR"
+       "detail": "收盘距 VWAP20 -2.58 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.336"
+       "detail": "CMF -0.359"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 15"
+       "detail": "MFI 13"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.34"
+       "detail": "A/D 20根归一斜率 -0.36"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.67 ATR"
+       "detail": "HMA55 3根斜率 -0.78 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -0.89 ATR"
+       "detail": "收盘距 KAMA30 -1.30 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.78 / VI- 1.22"
+       "detail": "VI+ 0.72 / VI- 1.25"
       },
       {
        "name": "Keltner位置",
@@ -12113,11 +12113,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 0.78"
+       "detail": "未突破，量比 0.11"
       }
      ],
-     "last_close": 253.38,
-     "last_candle_t": 1796428800,
+     "last_close": 251.48,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Binance 币股（bStocks）"
     },
@@ -12373,7 +12373,7 @@
      "source": "Binance 币股（bStocks）"
     }
    },
-   "snapshot_price": 253.74,
+   "snapshot_price": 251.5,
    "snapshot_price_source": "Binance Vision ticker（生成时刻现价）",
    "price_source": "Binance 币股（bStocks）",
    "spark_1d": [
@@ -12446,86 +12446,86 @@
    "timeframes": {
     "4h": {
      "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -2.82，无连续收敛/放大",
+     "momentum_basis": "MACD 柱 -2.83，无连续收敛/放大",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
-      "pos": 2,
-      "neg": 11,
+      "pos": 4,
+      "neg": 13,
       "valid": 21
      },
      "trend_votes": {
-      "pos": 5,
-      "neg": 10,
+      "pos": 3,
+      "neg": 11,
       "valid": 18
      },
      "macd": {
-      "dif": -0.93,
-      "dea": 0.48,
-      "hist": -2.82,
+      "dif": -1.94,
+      "dea": -0.52,
+      "hist": -2.83,
       "hist5": [
-       -2.69,
+       -2.88,
+       -2.82,
        -2.62,
        -2.59,
-       -2.88,
-       -2.82
+       -2.83
       ],
-      "cross_bars_ago": 15,
+      "cross_bars_ago": 18,
       "cross_kind": "死叉"
      },
-     "sma50": 285.5,
-     "sma200": 284.73,
-     "atr_pct": 1.55,
-     "vol20_pct": 0.92,
-     "maxdd120_pct": -5.53,
+     "sma50": 285.65,
+     "sma200": 284.69,
+     "atr_pct": 1.48,
+     "vol20_pct": 0.93,
+     "maxdd120_pct": -7.11,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -0.93 / DEA 0.48 / 柱 -2.82"
+       "detail": "MACD DIF -1.94 / DEA -0.52 / 柱 -2.83"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 41.6"
+       "detail": "RSI14 35.1"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -1.58%"
+       "detail": "ROC10 -4.53%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "ROC60 +2.01%"
+       "vote": 1,
+       "detail": "ROC60 +5.09%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 21 / %D 15"
+       "vote": -1,
+       "detail": "随机 %K 5 / %D 12"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -157"
+       "detail": "CCI20 -161"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 20 / 下 100"
+       "detail": "Aroon 上 8 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": 0,
-       "detail": "ADX 14 / +DI 18 / -DI 27"
+       "detail": "ADX 18 / +DI 16 / -DI 32"
       },
       {
        "name": "OBV量能",
@@ -12537,169 +12537,169 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": 1,
-       "detail": "SMA20 290.41 / SMA50 285.50"
+       "detail": "SMA20 288.19 / SMA50 285.65"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": 1,
-       "detail": "SMA50 285.50 / SMA200 284.73"
+       "detail": "SMA50 285.65 / SMA200 284.69"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 287.20 / EMA26 288.13"
+       "detail": "EMA12 284.74 / EMA26 286.68"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
-       "vote": 1,
-       "detail": "EWMAC16/64 标准化 +0.88"
+       "vote": 0,
+       "detail": "EWMAC16/64 标准化 +0.17"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 291.27"
+       "detail": "唐奇安20 中轨 290.41"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
-       "vote": 1,
-       "detail": "Supertrend ATR带 268.51~295.82"
+       "vote": -1,
+       "detail": "Supertrend ATR带 267.26~292.13"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 294.56"
+       "detail": "PSAR 空头侧 292.65"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 289.35 / 云底 286.18"
+       "detail": "一目 云顶 288.02 / 云底 286.18"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": 1,
-       "detail": "线性回归50 标准化斜率 +6.94"
+       "detail": "线性回归50 标准化斜率 +5.44"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 285.50"
+       "detail": "价 / SMA50 285.65"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 284.73"
+       "detail": "价 / SMA200 284.69"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": 0,
-       "detail": "TSMOM120 -3.0%"
+       "detail": "TSMOM120 -4.5%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 290.41"
+       "detail": "布林中轨 288.19"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST 3.49 / 信号 22.87"
+       "detail": "KST -10.62 / 信号 8.06"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": 0,
-       "detail": "距 250 根新高回撤 13.5%"
+       "detail": "距 250 根新高回撤 15.0%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B 0.10（反向）"
+       "detail": "%B -0.00（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "Z -1.61（反向）"
+       "vote": 1,
+       "detail": "Z -2.01（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 0,
-       "detail": "RSI 42 极端反转读法"
+       "detail": "RSI 35 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "60根收益偏度 0.46（反向）"
+       "vote": -1,
+       "detail": "60根收益偏度 0.61（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": 1,
-       "detail": "下行波动占比 38%"
+       "detail": "下行波动占比 40%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.64"
+       "detail": "价量相关 -0.65"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -1.43 ATR"
+       "detail": "收盘距 VWAP20 -2.37 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.176"
+       "detail": "CMF -0.210"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": 0,
-       "detail": "MFI 48"
+       "detail": "MFI 45"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.18"
+       "detail": "A/D 20根归一斜率 -0.21"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.61 ATR"
+       "detail": "HMA55 3根斜率 -0.87 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -1.77 ATR"
+       "detail": "收盘距 KAMA30 -2.23 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.81 / VI- 1.17"
+       "detail": "VI+ 0.79 / VI- 1.19"
       },
       {
        "name": "Keltner位置",
@@ -12711,11 +12711,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 0.54"
+       "detail": "创20根新低，量比 0.60"
       }
      ],
-     "last_close": 283.31,
-     "last_candle_t": 1796428800,
+     "last_close": 278.57,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Binance 币股（bStocks）"
     },
@@ -12983,7 +12983,7 @@
      "source": "Binance 币股（bStocks）"
     }
    },
-   "snapshot_price": 283.94,
+   "snapshot_price": 279.89,
    "snapshot_price_source": "Binance Vision ticker（生成时刻现价）",
    "price_source": "Binance 币股（bStocks）",
    "spark_1d": [
@@ -13056,116 +13056,116 @@
    "timeframes": {
     "4h": {
      "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -4.14，无连续收敛/放大",
-     "trend_dir": "中性",
-     "call_dir": "中性",
+     "momentum_basis": "MACD 柱 -3.50，无连续收敛/放大",
+     "trend_dir": "偏空",
+     "call_dir": "偏空",
      "momentum_votes": {
-      "pos": 3,
-      "neg": 11,
+      "pos": 1,
+      "neg": 14,
       "valid": 21
      },
      "trend_votes": {
-      "pos": 6,
-      "neg": 9,
+      "pos": 1,
+      "neg": 12,
       "valid": 18
      },
      "macd": {
-      "dif": -3.14,
-      "dea": -1.08,
-      "hist": -4.14,
+      "dif": -4.12,
+      "dea": -2.37,
+      "hist": -3.5,
       "hist5": [
-       -6.78,
-       -5.1,
-       -4.41,
        -4.59,
-       -4.14
+       -4.14,
+       -3.51,
+       -3.35,
+       -3.5
       ],
-      "cross_bars_ago": 17,
+      "cross_bars_ago": 20,
       "cross_kind": "死叉"
      },
-     "sma50": 632.24,
-     "sma200": 618.49,
-     "atr_pct": 1.49,
-     "vol20_pct": 0.85,
-     "maxdd120_pct": -4.48,
+     "sma50": 632.16,
+     "sma200": 618.52,
+     "atr_pct": 1.36,
+     "vol20_pct": 0.84,
+     "maxdd120_pct": -5.44,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -3.14 / DEA -1.08 / 柱 -4.14"
+       "detail": "MACD DIF -4.12 / DEA -2.37 / 柱 -3.50"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 42.7"
+       "detail": "RSI14 38.3"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -1.82%"
+       "detail": "ROC10 -2.01%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": 1,
-       "detail": "ROC60 +6.09%"
+       "detail": "ROC60 +6.66%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
        "vote": -1,
-       "detail": "随机 %K 20 / %D 20"
+       "detail": "随机 %K 6 / %D 14"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -112"
+       "detail": "CCI20 -110"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 40 / 下 80"
+       "detail": "Aroon 上 28 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
-       "vote": 1,
-       "detail": "ADX 21 / +DI 28 / -DI 25"
+       "vote": 0,
+       "detail": "ADX 13 / +DI 26 / -DI 29"
       },
       {
        "name": "OBV量能",
        "cat": "momentum",
-       "vote": 1,
+       "vote": -1,
        "detail": "OBV 20期均值方向"
       },
       {
        "name": "SMA20/50",
        "cat": "trend",
-       "vote": 1,
-       "detail": "SMA20 633.99 / SMA50 632.24"
+       "vote": -1,
+       "detail": "SMA20 630.31 / SMA50 632.16"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": 1,
-       "detail": "SMA50 632.24 / SMA200 618.49"
+       "detail": "SMA50 632.16 / SMA200 618.52"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 627.35 / EMA26 630.49"
+       "detail": "EMA12 624.04 / EMA26 628.16"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
-       "vote": 1,
-       "detail": "EWMAC16/64 标准化 +0.60"
+       "vote": 0,
+       "detail": "EWMAC16/64 标准化 +0.13"
       },
       {
        "name": "唐奇安20",
@@ -13176,116 +13176,116 @@
       {
        "name": "Supertrend",
        "cat": "trend",
-       "vote": 1,
-       "detail": "Supertrend ATR带 590.02~648.82"
+       "vote": -1,
+       "detail": "Supertrend ATR带 591.21~641.80"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 651.91"
+       "detail": "PSAR 空头侧 649.82"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 634.41 / 云底 634.02"
+       "detail": "一目 云顶 634.50 / 云底 633.74"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
-       "vote": 1,
-       "detail": "线性回归50 标准化斜率 +1.24"
+       "vote": 0,
+       "detail": "线性回归50 标准化斜率 -0.45"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 632.24"
+       "detail": "价 / SMA50 632.16"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
-       "vote": 1,
-       "detail": "价 / SMA200 618.49"
+       "vote": -1,
+       "detail": "价 / SMA200 618.52"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": 0,
-       "detail": "TSMOM120 -1.8%"
+       "detail": "TSMOM120 -2.8%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 633.99"
+       "detail": "布林中轨 630.31"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -12.66 / 信号 2.26"
+       "detail": "KST -21.13 / 信号 -8.72"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": 0,
-       "detail": "距 250 根新高回撤 6.1%"
+       "detail": "距 250 根新高回撤 7.0%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "%B 0.20（反向）"
+       "detail": "%B 0.15（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "Z -1.19（反向）"
+       "detail": "Z -1.41（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 0,
-       "detail": "RSI 43 极端反转读法"
+       "detail": "RSI 38 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": -1,
-       "detail": "60根收益偏度 1.92（反向）"
+       "detail": "60根收益偏度 1.96（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "下行波动占比 55%"
+       "vote": -1,
+       "detail": "下行波动占比 56%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": 0,
-       "detail": "价量相关 -0.14"
+       "detail": "价量相关 -0.26"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -1.64 ATR"
+       "detail": "收盘距 VWAP20 -2.41 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.396"
+       "detail": "CMF -0.401"
       },
       {
        "name": "MFI",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "MFI 44"
+       "vote": -1,
+       "detail": "MFI 26"
       },
       {
        "name": "A/D斜率",
@@ -13297,19 +13297,19 @@
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.55 ATR"
+       "detail": "HMA55 3根斜率 -0.61 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -0.81 ATR"
+       "detail": "收盘距 KAMA30 -1.49 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.84 / VI- 1.18"
+       "detail": "VI+ 0.77 / VI- 1.22"
       },
       {
        "name": "Keltner位置",
@@ -13321,11 +13321,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 0.28"
+       "detail": "未突破，量比 0.58"
       }
      ],
-     "last_close": 622.01,
-     "last_candle_t": 1796428800,
+     "last_close": 615.78,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Binance 币股（bStocks）"
     },
@@ -13593,7 +13593,7 @@
      "source": "Binance 币股（bStocks）"
     }
    },
-   "snapshot_price": 623.53,
+   "snapshot_price": 616.41,
    "snapshot_price_source": "Binance Vision ticker（生成时刻现价）",
    "price_source": "Binance 币股（bStocks）",
    "spark_1d": [
@@ -13665,87 +13665,87 @@
    "symbol": "MSFT",
    "timeframes": {
     "4h": {
-     "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -3.17，无连续收敛/放大",
+     "momentum_dir": "偏多",
+     "momentum_basis": "修复结构：柱连续 5 根收敛（-3→-2），DIF 上行向零轴回归",
      "trend_dir": "偏空",
-     "call_dir": "偏空",
+     "call_dir": "中性",
      "momentum_votes": {
-      "pos": 2,
+      "pos": 1,
       "neg": 16,
       "valid": 21
      },
      "trend_votes": {
-      "pos": 1,
-      "neg": 16,
+      "pos": 0,
+      "neg": 17,
       "valid": 18
      },
      "macd": {
-      "dif": -9.35,
-      "dea": -7.77,
-      "hist": -3.17,
+      "dif": -9.76,
+      "dea": -8.68,
+      "hist": -2.17,
       "hist5": [
-       -2.53,
-       -2.94,
-       -3.32,
        -3.48,
-       -3.17
+       -3.17,
+       -2.69,
+       -2.4,
+       -2.17
       ],
-      "cross_bars_ago": 28,
+      "cross_bars_ago": 31,
       "cross_kind": "死叉"
      },
-     "sma50": 482.5,
-     "sma200": 508.47,
-     "atr_pct": 1.0,
-     "vol20_pct": 0.57,
-     "maxdd120_pct": -15.14,
+     "sma50": 479.43,
+     "sma200": 507.32,
+     "atr_pct": 0.95,
+     "vol20_pct": 0.56,
+     "maxdd120_pct": -15.97,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -9.35 / DEA -7.77 / 柱 -3.17"
+       "detail": "MACD DIF -9.76 / DEA -8.68 / 柱 -2.17"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 19.1"
+       "detail": "RSI14 16.6"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -4.09%"
+       "detail": "ROC10 -4.86%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -9.06%"
+       "detail": "ROC60 -7.07%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
        "vote": 0,
-       "detail": "随机 %K 10 / %D 8"
+       "detail": "随机 %K 7 / %D 7"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -147"
+       "detail": "CCI20 -118"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 12 / 下 100"
+       "detail": "Aroon 上 4 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 72 / +DI 4 / -DI 45"
+       "detail": "ADX 78 / +DI 3 / -DI 48"
       },
       {
        "name": "OBV量能",
@@ -13757,169 +13757,169 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 466.57 / SMA50 482.50"
+       "detail": "SMA20 462.14 / SMA50 479.43"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 482.50 / SMA200 508.47"
+       "detail": "SMA50 479.43 / SMA200 507.32"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 459.03 / EMA26 468.38"
+       "detail": "EMA12 454.17 / EMA26 463.94"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -7.26"
+       "detail": "EWMAC16/64 标准化 -8.16"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 463.59"
+       "detail": "唐奇安20 中轨 462.45"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
-       "vote": 1,
-       "detail": "Supertrend ATR带 433.81~461.63"
+       "vote": -1,
+       "detail": "Supertrend ATR带 431.82~457.29"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 457.18"
+       "detail": "PSAR 空头侧 451.61"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 474.15 / 云底 462.87"
+       "detail": "一目 云顶 472.43 / 云底 458.76"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -18.92"
+       "detail": "线性回归50 标准化斜率 -21.85"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 482.50"
+       "detail": "价 / SMA50 479.43"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 508.47"
+       "detail": "价 / SMA200 507.32"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -13.6%"
+       "detail": "TSMOM120 -14.4%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 466.57"
+       "detail": "布林中轨 462.14"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -56.46 / 信号 -47.30"
+       "detail": "KST -63.41 / 信号 -53.76"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 20.8%"
+       "detail": "距 250 根新高回撤 21.6%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
-       "vote": 1,
-       "detail": "%B 0.07（反向）"
+       "vote": 0,
+       "detail": "%B 0.11（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "Z -1.72（反向）"
+       "detail": "Z -1.54（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 1,
-       "detail": "RSI 19 极端反转读法"
+       "detail": "RSI 17 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "60根收益偏度 0.38（反向）"
+       "detail": "60根收益偏度 0.40（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 88%"
+       "detail": "下行波动占比 89%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.56"
+       "detail": "价量相关 -0.53"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -2.83 ATR"
+       "detail": "收盘距 VWAP20 -3.65 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.299"
+       "detail": "CMF -0.312"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 17"
+       "detail": "MFI 10"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.30"
+       "detail": "A/D 20根归一斜率 -0.31"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -1.48 ATR"
+       "detail": "HMA55 3根斜率 -1.52 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -0.99 ATR"
+       "detail": "收盘距 KAMA30 -0.75 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.61 / VI- 1.43"
+       "detail": "VI+ 0.49 / VI- 1.46"
       },
       {
        "name": "Keltner位置",
@@ -13931,11 +13931,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 1.07"
+       "detail": "创20根新低，量比 0.28"
       }
      ],
-     "last_close": 449.35,
-     "last_candle_t": 1796428800,
+     "last_close": 444.96,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Binance 币股（bStocks）"
     },
@@ -14203,7 +14203,7 @@
      "source": "Binance 币股（bStocks）"
     }
    },
-   "snapshot_price": 449.09,
+   "snapshot_price": 445.7,
    "snapshot_price_source": "Binance Vision ticker（生成时刻现价）",
    "price_source": "Binance 币股（bStocks）",
    "spark_1d": [
@@ -14275,87 +14275,87 @@
    "symbol": "NVDA",
    "timeframes": {
     "4h": {
-     "momentum_dir": "偏空",
-     "momentum_basis": "MACD 死叉且柱连续放大向下，柱 -3.68",
+     "momentum_dir": "中性",
+     "momentum_basis": "MACD 柱 -3.03，无连续收敛/放大",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
-      "pos": 3,
-      "neg": 16,
+      "pos": 2,
+      "neg": 17,
       "valid": 21
      },
      "trend_votes": {
-      "pos": 1,
-      "neg": 16,
+      "pos": 0,
+      "neg": 17,
       "valid": 18
      },
      "macd": {
-      "dif": -4.12,
-      "dea": -2.28,
-      "hist": -3.68,
+      "dif": -5.01,
+      "dea": -3.49,
+      "hist": -3.03,
       "hist5": [
-       -2.22,
-       -2.97,
-       -3.12,
        -3.6,
-       -3.68
+       -3.68,
+       -3.45,
+       -3.21,
+       -3.03
       ],
-      "cross_bars_ago": 15,
+      "cross_bars_ago": 18,
       "cross_kind": "死叉"
      },
-     "sma50": 149.83,
-     "sma200": 163.01,
-     "atr_pct": 2.99,
+     "sma50": 148.61,
+     "sma200": 161.91,
+     "atr_pct": 2.84,
      "vol20_pct": 1.79,
-     "maxdd120_pct": -20.39,
+     "maxdd120_pct": -21.72,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -4.12 / DEA -2.28 / 柱 -3.68"
+       "detail": "MACD DIF -5.01 / DEA -3.49 / 柱 -3.03"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 29.2"
+       "detail": "RSI14 27.3"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -9.27%"
+       "detail": "ROC10 -12.08%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC60 -12.11%"
+       "detail": "ROC60 -7.58%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 12 / %D 9"
+       "vote": -1,
+       "detail": "随机 %K 8 / %D 10"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -183"
+       "detail": "CCI20 -126"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 12 / 下 100"
+       "detail": "Aroon 上 4 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ADX 43 / +DI 6 / -DI 38"
+       "detail": "ADX 55 / +DI 5 / -DI 39"
       },
       {
        "name": "OBV量能",
@@ -14367,169 +14367,169 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA20 147.56 / SMA50 149.83"
+       "detail": "SMA20 144.35 / SMA50 148.61"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 149.83 / SMA200 163.01"
+       "detail": "SMA50 148.61 / SMA200 161.91"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 142.25 / EMA26 146.37"
+       "detail": "EMA12 138.65 / EMA26 143.65"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": -1,
-       "detail": "EWMAC16/64 标准化 -2.13"
+       "detail": "EWMAC16/64 标准化 -3.38"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 146.29"
+       "detail": "唐奇安20 中轨 143.53"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
-       "vote": 1,
-       "detail": "Supertrend ATR带 120.66~145.51"
+       "vote": -1,
+       "detail": "Supertrend ATR带 120.84~143.33"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 147.64"
+       "detail": "PSAR 空头侧 141.07"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 146.16 / 云底 144.06"
+       "detail": "一目 云顶 145.39 / 云底 141.66"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": -1,
-       "detail": "线性回归50 标准化斜率 -2.96"
+       "detail": "线性回归50 标准化斜率 -4.79"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 149.83"
+       "detail": "价 / SMA50 148.61"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 163.01"
+       "detail": "价 / SMA200 161.91"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -16.8%"
+       "detail": "TSMOM120 -17.6%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 147.56"
+       "detail": "布林中轨 144.35"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -54.27 / 信号 -19.27"
+       "detail": "KST -84.73 / 信号 -45.22"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": -1,
-       "detail": "距 250 根新高回撤 39.2%"
+       "detail": "距 250 根新高回撤 40.2%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B -0.00（反向）"
+       "detail": "%B 0.09（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
-       "vote": 1,
-       "detail": "Z -2.01（反向）"
+       "vote": 0,
+       "detail": "Z -1.65（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 1,
-       "detail": "RSI 29 极端反转读法"
+       "detail": "RSI 27 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "60根收益偏度 -0.29（反向）"
+       "detail": "60根收益偏度 -0.33（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 70%"
+       "detail": "下行波动占比 71%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.43"
+       "detail": "价量相关 -0.45"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -2.64 ATR"
+       "detail": "收盘距 VWAP20 -3.07 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.246"
+       "detail": "CMF -0.216"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 37"
+       "detail": "MFI 35"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.25"
+       "detail": "A/D 20根归一斜率 -0.22"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.96 ATR"
+       "detail": "HMA55 3根斜率 -1.28 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -2.49 ATR"
+       "detail": "收盘距 KAMA30 -1.65 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.67 / VI- 1.32"
+       "detail": "VI+ 0.64 / VI- 1.33"
       },
       {
        "name": "Keltner位置",
@@ -14541,11 +14541,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 1.86"
+       "detail": "未突破，量比 0.65"
       }
      ],
-     "last_close": 134.12,
-     "last_candle_t": 1796428800,
+     "last_close": 131.88,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Binance 币股（bStocks）"
     },
@@ -14813,7 +14813,7 @@
      "source": "Binance 币股（bStocks）"
     }
    },
-   "snapshot_price": 134.6,
+   "snapshot_price": 132.74,
    "snapshot_price_source": "Binance Vision ticker（生成时刻现价）",
    "price_source": "Binance 币股（bStocks）",
    "spark_1d": [
@@ -14886,7 +14886,7 @@
    "timeframes": {
     "4h": {
      "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -4.79，无连续收敛/放大",
+     "momentum_basis": "MACD 柱 -4.37，无连续收敛/放大",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
@@ -14895,77 +14895,77 @@
       "valid": 21
      },
      "trend_votes": {
-      "pos": 4,
-      "neg": 11,
+      "pos": 3,
+      "neg": 12,
       "valid": 18
      },
      "macd": {
-      "dif": -1.14,
-      "dea": 1.26,
-      "hist": -4.79,
+      "dif": -2.59,
+      "dea": -0.4,
+      "hist": -4.37,
       "hist5": [
-       -3.1,
-       -3.75,
-       -3.99,
        -4.84,
-       -4.79
+       -4.79,
+       -4.56,
+       -4.31,
+       -4.37
       ],
-      "cross_bars_ago": 16,
+      "cross_bars_ago": 19,
       "cross_kind": "死叉"
      },
-     "sma50": 657.75,
-     "sma200": 660.83,
-     "atr_pct": 1.07,
+     "sma50": 658.07,
+     "sma200": 660.12,
+     "atr_pct": 1.06,
      "vol20_pct": 0.79,
-     "maxdd120_pct": -4.47,
+     "maxdd120_pct": -5.14,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -1.14 / DEA 1.26 / 柱 -4.79"
+       "detail": "MACD DIF -2.59 / DEA -0.40 / 柱 -4.37"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 42.2"
+       "detail": "RSI14 38.1"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -1.25%"
+       "detail": "ROC10 -3.58%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": 1,
-       "detail": "ROC60 +3.15%"
+       "detail": "ROC60 +5.99%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
        "vote": 0,
-       "detail": "随机 %K 20 / %D 10"
+       "detail": "随机 %K 20 / %D 18"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -186"
+       "detail": "CCI20 -149"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 68 / 下 100"
+       "detail": "Aroon 上 56 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "ADX 18 / +DI 14 / -DI 26"
+       "vote": -1,
+       "detail": "ADX 22 / +DI 11 / -DI 31"
       },
       {
        "name": "OBV量能",
@@ -14977,169 +14977,169 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": 1,
-       "detail": "SMA20 663.53 / SMA50 657.75"
+       "detail": "SMA20 661.27 / SMA50 658.07"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 657.75 / SMA200 660.83"
+       "detail": "SMA50 658.07 / SMA200 660.12"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 659.17 / EMA26 660.31"
+       "detail": "EMA12 655.71 / EMA26 658.29"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": 1,
-       "detail": "EWMAC16/64 标准化 +0.78"
+       "detail": "EWMAC16/64 标准化 +0.27"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 662.82"
+       "detail": "唐奇安20 中轨 661.37"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
-       "vote": 1,
-       "detail": "Supertrend ATR带 628.33~671.96"
+       "vote": -1,
+       "detail": "Supertrend ATR带 625.01~667.48"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 671.28"
+       "detail": "PSAR 空头侧 664.64"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 661.37 / 云底 655.97"
+       "detail": "一目 云顶 656.43 / 云底 655.77"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": 1,
-       "detail": "线性回归50 标准化斜率 +3.80"
+       "detail": "线性回归50 标准化斜率 +2.42"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 657.75"
+       "detail": "价 / SMA50 658.07"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 660.83"
+       "detail": "价 / SMA200 660.12"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": 0,
-       "detail": "TSMOM120 -3.0%"
+       "detail": "TSMOM120 -3.4%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 663.53"
+       "detail": "布林中轨 661.27"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST 4.62 / 信号 14.58"
+       "detail": "KST -5.79 / 信号 6.69"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": 0,
-       "detail": "距 250 根新高回撤 10.6%"
+       "detail": "距 250 根新高回撤 11.2%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B 0.08（反向）"
+       "detail": "%B 0.07（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "Z -1.70（反向）"
+       "detail": "Z -1.71（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 0,
-       "detail": "RSI 42 极端反转读法"
+       "detail": "RSI 38 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": -1,
-       "detail": "60根收益偏度 1.25（反向）"
+       "detail": "60根收益偏度 1.55（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": 0,
-       "detail": "下行波动占比 54%"
+       "detail": "下行波动占比 55%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "价量相关 -0.38"
+       "detail": "价量相关 -0.41"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -1.28 ATR"
+       "detail": "收盘距 VWAP20 -1.72 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.128"
+       "detail": "CMF -0.061"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 38"
+       "detail": "MFI 32"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
-       "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.13"
+       "vote": 0,
+       "detail": "A/D 20根归一斜率 -0.06"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.47 ATR"
+       "detail": "HMA55 3根斜率 -0.64 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -1.36 ATR"
+       "detail": "收盘距 KAMA30 -1.25 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.84 / VI- 1.14"
+       "detail": "VI+ 0.76 / VI- 1.18"
       },
       {
        "name": "Keltner位置",
@@ -15151,11 +15151,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 1.09"
+       "detail": "未突破，量比 1.55"
       }
      ],
-     "last_close": 652.63,
-     "last_candle_t": 1796428800,
+     "last_close": 648.02,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Binance 币股（bStocks）"
     },
@@ -15423,7 +15423,7 @@
      "source": "Binance 币股（bStocks）"
     }
    },
-   "snapshot_price": 652.88,
+   "snapshot_price": 649.98,
    "snapshot_price_source": "Binance Vision ticker（生成时刻现价）",
    "price_source": "Binance 币股（bStocks）",
    "spark_1d": [
@@ -15496,86 +15496,86 @@
    "timeframes": {
     "4h": {
      "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -3.08，无连续收敛/放大",
+     "momentum_basis": "MACD 柱 -2.84，无连续收敛/放大",
      "trend_dir": "偏空",
      "call_dir": "偏空",
      "momentum_votes": {
       "pos": 2,
-      "neg": 13,
+      "neg": 15,
       "valid": 21
      },
      "trend_votes": {
-      "pos": 4,
-      "neg": 12,
+      "pos": 2,
+      "neg": 13,
       "valid": 18
      },
      "macd": {
-      "dif": -1.24,
-      "dea": 0.3,
-      "hist": -3.08,
+      "dif": -2.17,
+      "dea": -0.75,
+      "hist": -2.84,
       "hist5": [
-       -1.77,
-       -2.2,
-       -2.51,
        -3.18,
-       -3.08
+       -3.08,
+       -2.84,
+       -2.75,
+       -2.84
       ],
-      "cross_bars_ago": 18,
+      "cross_bars_ago": 21,
       "cross_kind": "死叉"
      },
-     "sma50": 733.36,
-     "sma200": 736.54,
-     "atr_pct": 0.65,
-     "vol20_pct": 0.43,
-     "maxdd120_pct": -3.68,
+     "sma50": 733.34,
+     "sma200": 736.03,
+     "atr_pct": 0.61,
+     "vol20_pct": 0.44,
+     "maxdd120_pct": -4.19,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF -1.24 / DEA 0.30 / 柱 -3.08"
+       "detail": "MACD DIF -2.17 / DEA -0.75 / 柱 -2.84"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 41.8"
+       "detail": "RSI14 37.1"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -0.71%"
+       "detail": "ROC10 -1.97%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": 1,
-       "detail": "ROC60 +1.83%"
+       "detail": "ROC60 +3.44%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 28 / %D 13"
+       "vote": -1,
+       "detail": "随机 %K 9 / %D 19"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -189"
+       "detail": "CCI20 -148"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 40 / 下 100"
+       "detail": "Aroon 上 28 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "ADX 17 / +DI 16 / -DI 28"
+       "vote": -1,
+       "detail": "ADX 22 / +DI 14 / -DI 31"
       },
       {
        "name": "OBV量能",
@@ -15587,139 +15587,139 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": 1,
-       "detail": "SMA20 735.65 / SMA50 733.36"
+       "detail": "SMA20 733.99 / SMA50 733.34"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": -1,
-       "detail": "SMA50 733.36 / SMA200 736.54"
+       "detail": "SMA50 733.34 / SMA200 736.03"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
        "vote": -1,
-       "detail": "EMA12 732.46 / EMA26 733.70"
+       "detail": "EMA12 730.02 / EMA26 732.19"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
-       "vote": 1,
-       "detail": "EWMAC16/64 标准化 +0.63"
+       "vote": 0,
+       "detail": "EWMAC16/64 标准化 +0.03"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 733.62"
+       "detail": "唐奇安20 中轨 732.51"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
-       "vote": 1,
-       "detail": "Supertrend ATR带 711.16~741.16"
+       "vote": -1,
+       "detail": "Supertrend ATR带 711.07~738.49"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 738.81"
+       "detail": "PSAR 空头侧 734.54"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
        "vote": -1,
-       "detail": "一目 云顶 732.36 / 云底 730.98"
+       "detail": "一目 云顶 731.79 / 云底 731.22"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": 1,
-       "detail": "线性回归50 标准化斜率 +2.48"
+       "detail": "线性回归50 标准化斜率 +0.93"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 733.36"
+       "detail": "价 / SMA50 733.34"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA200 736.54"
+       "detail": "价 / SMA200 736.03"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
        "vote": -1,
-       "detail": "TSMOM120 -2.8%"
+       "detail": "TSMOM120 -3.3%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 735.65"
+       "detail": "布林中轨 733.99"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST -0.83 / 信号 5.13"
+       "detail": "KST -6.25 / 信号 0.63"
       },
       {
        "name": "距新高",
        "cat": "momentum",
        "vote": 0,
-       "detail": "距 250 根新高回撤 6.2%"
+       "detail": "距 250 根新高回撤 6.7%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B 0.06（反向）"
+       "detail": "%B 0.04（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "Z -1.74（反向）"
+       "detail": "Z -1.82（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 0,
-       "detail": "RSI 42 极端反转读法"
+       "detail": "RSI 37 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": -1,
-       "detail": "60根收益偏度 1.57（反向）"
+       "detail": "60根收益偏度 1.95（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": -1,
-       "detail": "下行波动占比 61%"
+       "detail": "下行波动占比 62%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
        "vote": 0,
-       "detail": "价量相关 -0.28"
+       "detail": "价量相关 -0.29"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -0.90 ATR"
+       "detail": "收盘距 VWAP20 -1.63 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.345"
+       "detail": "CMF -0.289"
       },
       {
        "name": "MFI",
@@ -15731,25 +15731,25 @@
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.34"
+       "detail": "A/D 20根归一斜率 -0.29"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.49 ATR"
+       "detail": "HMA55 3根斜率 -0.68 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -1.24 ATR"
+       "detail": "收盘距 KAMA30 -1.63 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.79 / VI- 1.17"
+       "detail": "VI+ 0.79 / VI- 1.19"
       },
       {
        "name": "Keltner位置",
@@ -15761,11 +15761,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 2.93"
+       "detail": "未突破，量比 0.41"
       }
      ],
-     "last_close": 728.2,
-     "last_candle_t": 1796428800,
+     "last_close": 724.35,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Binance 币股（bStocks）"
     },
@@ -16033,7 +16033,7 @@
      "source": "Binance 币股（bStocks）"
     }
    },
-   "snapshot_price": 728.63,
+   "snapshot_price": 725.51,
    "snapshot_price_source": "Binance Vision ticker（生成时刻现价）",
    "price_source": "Binance 币股（bStocks）",
    "spark_1d": [
@@ -16106,86 +16106,86 @@
    "timeframes": {
     "4h": {
      "momentum_dir": "中性",
-     "momentum_basis": "MACD 柱 -5.16，无连续收敛/放大",
-     "trend_dir": "中性",
-     "call_dir": "中性",
+     "momentum_basis": "MACD 柱 -4.59，无连续收敛/放大",
+     "trend_dir": "偏空",
+     "call_dir": "偏空",
      "momentum_votes": {
-      "pos": 3,
-      "neg": 13,
+      "pos": 2,
+      "neg": 14,
       "valid": 21
      },
      "trend_votes": {
-      "pos": 8,
-      "neg": 7,
+      "pos": 5,
+      "neg": 10,
       "valid": 18
      },
      "macd": {
-      "dif": 0.0,
-      "dea": 2.58,
-      "hist": -5.16,
+      "dif": -1.46,
+      "dea": 0.84,
+      "hist": -4.59,
       "hist5": [
-       -3.77,
-       -4.36,
-       -4.76,
        -5.34,
-       -5.16
+       -5.16,
+       -4.79,
+       -4.58,
+       -4.59
       ],
-      "cross_bars_ago": 11,
+      "cross_bars_ago": 14,
       "cross_kind": "死叉"
      },
-     "sma50": 409.47,
-     "sma200": 385.63,
-     "atr_pct": 1.55,
+     "sma50": 410.71,
+     "sma200": 385.72,
+     "atr_pct": 1.42,
      "vol20_pct": 0.91,
-     "maxdd120_pct": -4.27,
+     "maxdd120_pct": -5.3,
      "factors": [
       {
        "name": "MACD",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MACD DIF 0.00 / DEA 2.58 / 柱 -5.16"
+       "detail": "MACD DIF -1.46 / DEA 0.84 / 柱 -4.59"
       },
       {
        "name": "RSI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "RSI14 43.5"
+       "detail": "RSI14 38.9"
       },
       {
        "name": "ROC10",
        "cat": "momentum",
        "vote": -1,
-       "detail": "ROC10 -2.31%"
+       "detail": "ROC10 -4.20%"
       },
       {
        "name": "ROC60",
        "cat": "momentum",
        "vote": 1,
-       "detail": "ROC60 +7.12%"
+       "detail": "ROC60 +11.29%"
       },
       {
        "name": "随机指标",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "随机 %K 18 / %D 9"
+       "vote": -1,
+       "detail": "随机 %K 6 / %D 13"
       },
       {
        "name": "CCI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CCI20 -182"
+       "detail": "CCI20 -137"
       },
       {
        "name": "Aroon",
        "cat": "momentum",
        "vote": -1,
-       "detail": "Aroon 上 68 / 下 100"
+       "detail": "Aroon 上 56 / 下 100"
       },
       {
        "name": "ADX/DMI",
        "cat": "momentum",
-       "vote": -1,
-       "detail": "ADX 24 / +DI 20 / -DI 20"
+       "vote": 0,
+       "detail": "ADX 13 / +DI 18 / -DI 25"
       },
       {
        "name": "OBV量能",
@@ -16197,169 +16197,169 @@
        "name": "SMA20/50",
        "cat": "trend",
        "vote": 1,
-       "detail": "SMA20 419.15 / SMA50 409.47"
+       "detail": "SMA20 417.21 / SMA50 410.71"
       },
       {
        "name": "SMA50/200",
        "cat": "trend",
        "vote": 1,
-       "detail": "SMA50 409.47 / SMA200 385.63"
+       "detail": "SMA50 410.71 / SMA200 385.72"
       },
       {
        "name": "EMA12/26",
        "cat": "trend",
-       "vote": 1,
-       "detail": "EMA12 414.62 / EMA26 414.61"
+       "vote": -1,
+       "detail": "EMA12 411.62 / EMA26 413.08"
       },
       {
        "name": "EWMAC16/64",
        "cat": "trend",
        "vote": 1,
-       "detail": "EWMAC16/64 标准化 +2.84"
+       "detail": "EWMAC16/64 标准化 +2.08"
       },
       {
        "name": "唐奇安20",
        "cat": "trend",
        "vote": -1,
-       "detail": "唐奇安20 中轨 418.07"
+       "detail": "唐奇安20 中轨 417.56"
       },
       {
        "name": "Supertrend",
        "cat": "trend",
-       "vote": 1,
-       "detail": "Supertrend ATR带 386.92~426.89"
+       "vote": -1,
+       "detail": "Supertrend ATR带 387.95~422.72"
       },
       {
        "name": "PSAR",
        "cat": "trend",
        "vote": -1,
-       "detail": "PSAR 空头侧 425.13"
+       "detail": "PSAR 空头侧 419.50"
       },
       {
        "name": "一目均衡",
        "cat": "trend",
-       "vote": 0,
-       "detail": "一目 云顶 417.56 / 云底 406.14"
+       "vote": -1,
+       "detail": "一目 云顶 415.43 / 云底 406.60"
       },
       {
        "name": "线性回归50",
        "cat": "trend",
        "vote": 1,
-       "detail": "线性回归50 标准化斜率 +8.64"
+       "detail": "线性回归50 标准化斜率 +6.12"
       },
       {
        "name": "价vsSMA50",
        "cat": "trend",
        "vote": -1,
-       "detail": "价 / SMA50 409.47"
+       "detail": "价 / SMA50 410.71"
       },
       {
        "name": "价vsSMA200",
        "cat": "trend",
        "vote": 1,
-       "detail": "价 / SMA200 385.63"
+       "detail": "价 / SMA200 385.72"
       },
       {
        "name": "TSMOM120",
        "cat": "trend",
-       "vote": 1,
-       "detail": "TSMOM120 +5.9%"
+       "vote": 0,
+       "detail": "TSMOM120 +4.7%"
       },
       {
        "name": "布林中轨",
        "cat": "trend",
        "vote": -1,
-       "detail": "布林中轨 419.15"
+       "detail": "布林中轨 417.21"
       },
       {
        "name": "KST",
        "cat": "momentum",
        "vote": -1,
-       "detail": "KST 16.34 / 信号 36.96"
+       "detail": "KST -0.73 / 信号 21.44"
       },
       {
        "name": "距新高",
        "cat": "momentum",
-       "vote": 1,
-       "detail": "距 250 根新高回撤 5.0%"
+       "vote": 0,
+       "detail": "距 250 根新高回撤 6.0%"
       },
       {
        "name": "布林%B反向",
        "cat": "momentum",
        "vote": 1,
-       "detail": "%B 0.08（反向）"
+       "detail": "%B 0.07（反向）"
       },
       {
        "name": "Z分数反向",
        "cat": "momentum",
        "vote": 0,
-       "detail": "Z -1.68（反向）"
+       "detail": "Z -1.72（反向）"
       },
       {
        "name": "RSI反转",
        "cat": "momentum",
        "vote": 0,
-       "detail": "RSI 44 极端反转读法"
+       "detail": "RSI 39 极端反转读法"
       },
       {
        "name": "收益偏度反向",
        "cat": "momentum",
        "vote": -1,
-       "detail": "60根收益偏度 1.35（反向）"
+       "detail": "60根收益偏度 2.02（反向）"
       },
       {
        "name": "下行波动占比",
        "cat": "momentum",
        "vote": 0,
-       "detail": "下行波动占比 46%"
+       "detail": "下行波动占比 48%"
       },
       {
        "name": "价量相关20",
        "cat": "momentum",
-       "vote": 0,
-       "detail": "价量相关 -0.24"
+       "vote": -1,
+       "detail": "价量相关 -0.31"
       },
       {
        "name": "VWAP位置20",
        "cat": "momentum",
        "vote": -1,
-       "detail": "收盘距 VWAP20 -1.43 ATR"
+       "detail": "收盘距 VWAP20 -2.20 ATR"
       },
       {
        "name": "Chaikin资金流",
        "cat": "momentum",
        "vote": -1,
-       "detail": "CMF -0.262"
+       "detail": "CMF -0.251"
       },
       {
        "name": "MFI",
        "cat": "momentum",
        "vote": -1,
-       "detail": "MFI 33"
+       "detail": "MFI 28"
       },
       {
        "name": "A/D斜率",
        "cat": "momentum",
        "vote": -1,
-       "detail": "A/D 20根归一斜率 -0.26"
+       "detail": "A/D 20根归一斜率 -0.25"
       },
       {
        "name": "Hull均线55",
        "cat": "trend",
        "vote": -1,
-       "detail": "HMA55 3根斜率 -0.50 ATR"
+       "detail": "HMA55 3根斜率 -0.73 ATR"
       },
       {
        "name": "KAMA30",
        "cat": "trend",
        "vote": -1,
-       "detail": "收盘距 KAMA30 -1.33 ATR"
+       "detail": "收盘距 KAMA30 -1.47 ATR"
       },
       {
        "name": "Vortex14",
        "cat": "trend",
        "vote": -1,
-       "detail": "VI+ 0.82 / VI- 1.18"
+       "detail": "VI+ 0.77 / VI- 1.21"
       },
       {
        "name": "Keltner位置",
@@ -16371,11 +16371,11 @@
        "name": "放量突破",
        "cat": "trend",
        "vote": 0,
-       "detail": "未突破，量比 0.65"
+       "detail": "未突破，量比 0.70"
       }
      ],
-     "last_close": 409.15,
-     "last_candle_t": 1796428800,
+     "last_close": 404.75,
+     "last_candle_t": 1796472000,
      "bars": 399,
      "source": "Binance 币股（bStocks）"
     },
@@ -16643,7 +16643,7 @@
      "source": "Binance 币股（bStocks）"
     }
    },
-   "snapshot_price": 409.82,
+   "snapshot_price": 406.58,
    "snapshot_price_source": "Binance Vision ticker（生成时刻现价）",
    "price_source": "Binance 币股（bStocks）",
    "spark_1d": [
